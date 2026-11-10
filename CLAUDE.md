@@ -77,8 +77,8 @@ npm run maps           -> static/maps/{world,atlantic}-{night,day}.svg (Natural 
 
 ## Deploy
 
-- Cloudflare Pages, built from GitHub `Paul-Verdure/dogtrails` on every push (`main` = production,
-  other branches = preview URLs). Build command `npm run build`, output `build`, Node from `.node-version`.
+- Cloudflare Workers static assets (`wrangler.jsonc`, no Worker script), built by Workers Builds from GitHub
+  `Paul-Verdure/dogtrails` on every push to `main`: `npm run build`, then `npx wrangler deploy`; Node from `.node-version`.
 - `static/_headers`: cache (hashed `_app/immutable` 1 year; `photos/`, `maps/` 1 week) and security headers.
   `build/404.html` is the adapter-static fallback; `/sitemap.xml` is prerendered (`src/lib/site.ts`: site URL).
 - Plausible is off unless the build sets `PLAUSIBLE_DOMAIN` (`src/hooks.server.ts`). No other tracking.

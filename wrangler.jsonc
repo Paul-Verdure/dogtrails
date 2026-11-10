@@ -1,0 +1,14 @@
+// Cloudflare Workers static assets: the prerendered site of adapter-static, no Worker script.
+// Workers Builds runs `npm run build`, then `npx wrangler deploy`.
+// build/_headers (from static/_headers) sets the caching and security headers.
+{
+	"name": "dogtrails",
+	"compatibility_date": "2026-11-01",
+	"assets": {
+		"directory": "./build",
+		// /explore serves explore.html, /explore/ and /explore.html redirect to /explore
+		"html_handling": "auto-trailing-slash",
+		// any unknown path gets build/404.html with a 404 status
+		"not_found_handling": "404-page"
+	}
+}

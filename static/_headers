@@ -1,5 +1,6 @@
-# Cloudflare Pages response headers (https://developers.cloudflare.com/pages/configuration/headers/).
-# HTML keeps the Pages default (revalidated on every visit), so a deploy shows at once.
+# Response headers of the Cloudflare Workers static assets (wrangler.jsonc),
+# https://developers.cloudflare.com/workers/static-assets/headers/
+# HTML keeps the default (revalidated on every visit), so a deploy shows at once.
 
 # hashed by Vite: a new build gives new names, so they never change
 /_app/immutable/*
@@ -15,7 +16,3 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
-
-# preview deployments and the pages.dev address stay out of search engines
-https://:project.pages.dev/*
-  X-Robots-Tag: noindex
