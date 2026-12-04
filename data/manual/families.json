@@ -6,14 +6,14 @@
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 228, group 10 (Sighthounds); Parker clade Mediterranean. Sighthound by type and FCI group.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "airedale-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 7, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "alaskan-malamute",
@@ -29,14 +29,14 @@
 			"family": "spitz",
 			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade Nordic Spitz. Spitz type descended from German Spitz.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "american-hairless-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade American Terrier. Terrier by name and use (ratting); same clade as the Rat Terrier (terrier).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "american-staffordshire-terrier",
@@ -61,105 +61,105 @@
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 287, group 1 (Sheepdogs and Cattledogs); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "australian-kelpie",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 293, group 1 (Sheepdogs and Cattledogs); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "australian-shepherd",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 342, group 1 (Sheepdogs and Cattledogs); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "australian-silky-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 236, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "australian-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 8, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "azawakh",
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 307, group 10 (Sighthounds); Parker clade Mediterranean.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "basenji",
 			"family": "ancient",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 43, group 5 (Spitz and primitive types); no Parker clade. No clade in Parker 2017 (outside every clade, like other old lineages); FCI group 5 primitive type.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bearded-collie",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 271, group 1 (Sheepdogs and Cattledogs); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bedlington-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 9, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "belgian-groenendael",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 15, group 1 (Sheepdogs and Cattledogs); Parker clade Continental Herder.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "belgian-malinois",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 15, group 1 (Sheepdogs and Cattledogs); Parker clade Continental Herder.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "belgian-tervuren",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 15, group 1 (Sheepdogs and Cattledogs); Parker clade Continental Herder.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "berger-picard",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 176, group 1 (Sheepdogs and Cattledogs); Parker clade New World.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bernese-mountain-dog",
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 45, group 2 (Pinscher and Schnauzer); Parker clade Alpine. Swiss mountain dog, FCI group 2 and Alpine clade like the Saint Bernard (mastiff).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bichon-frise",
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 215, group 9 (Companion and Toy Dogs); Parker clade Poodle.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "black-russian-terrier",
@@ -175,21 +175,21 @@
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 84, group 6 (Scent hounds and related breeds); Parker clade Scent Hound. Scent hound, like the Beagle and the Basset Hound (hunting).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "boerboel",
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade European Mastiff.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "border-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 10, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "borzoi",
@@ -214,21 +214,21 @@
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 191, group 1 (Sheepdogs and Cattledogs); Parker clade Continental Herder. FCI group 1 (cattle dogs).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "boxer",
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 144, group 2 (Pinscher and Schnauzer); Parker clade European Mastiff.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "brittany",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 95, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bull-terrier",
@@ -244,49 +244,49 @@
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 149, group 2 (Pinscher and Schnauzer); Parker clade European Mastiff. FCI group 2 (molossoid).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bullmastiff",
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 157, group 2 (Pinscher and Schnauzer); Parker clade European Mastiff.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "cairn-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 4, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "cane-corso",
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 343, group 2 (Pinscher and Schnauzer); Parker clade European Mastiff.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "cane-paratore",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade New World. Italian herding dog.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "cardigan-welsh-corgi",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 38, group 1 (Sheepdogs and Cattledogs); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "cavalier-king-charles-spaniel",
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 136, group 9 (Companion and Toy Dogs); Parker clade Spaniel.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "chinook",
@@ -311,21 +311,21 @@
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 283, group 9 (Companion and Toy Dogs); Parker clade Poodle.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "curly-coated-retriever",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 110, group 8 (Retrievers); Parker clade Retriever. Retriever, like the Golden Retriever (hunting).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dachshund",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 148, group 4 (Dachshunds); Parker clade Scent Hound.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dalmatian",
@@ -350,35 +350,35 @@
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 116, group 2 (Pinscher and Schnauzer); Parker clade European Mastiff.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "english-cocker-spaniel",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 5, group 8 (Retrievers); Parker clade Spaniel.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "english-foxhound",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 159, group 6 (Scent hounds and related breeds); Parker clade Scent Hound.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "english-setter",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 2, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "english-springer-spaniel",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 125, group 8 (Retrievers); Parker clade Spaniel.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eurasier",
@@ -394,7 +394,7 @@
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 123, group 8 (Retrievers); Parker clade Spaniel.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "finnish-spitz",
@@ -410,7 +410,7 @@
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 121, group 8 (Retrievers); Parker clade Retriever.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "french-bulldog",
@@ -426,7 +426,7 @@
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 98, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "giant-schnauzer",
@@ -442,28 +442,28 @@
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 302, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gordon-setter",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 6, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "great-dane",
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 235, group 2 (Pinscher and Schnauzer); Parker clade European Mastiff.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "greater-swiss-mountain-dog",
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 58, group 2 (Pinscher and Schnauzer); Parker clade Alpine. Swiss mountain dog, FCI group 2 and Alpine clade like the Saint Bernard (mastiff).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "greenland-dog",
@@ -479,77 +479,77 @@
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 158, group 10 (Sighthounds); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "havanese",
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 250, group 9 (Companion and Toy Dogs); Parker clade Poodle.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ibizan-hound",
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 89, group 5 (Spitz and primitive types); Parker clade Mediterranean. Podenco, FCI group 5 primitive; Mediterranean clade like the Saluki.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "irish-setter",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 120, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "irish-water-spaniel",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 124, group 8 (Retrievers); Parker clade Retriever.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "irish-wolfhound",
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 160, group 10 (Sighthounds); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "italian-greyhound",
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 200, group 10 (Sighthounds); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jack-russell-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 345, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "japanese-chin",
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 206, group 9 (Companion and Toy Dogs); Parker clade Asian Toy.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "keeshond",
 			"family": "spitz",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 97, group 5 (Spitz and primitive types); Parker clade Nordic Spitz.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kerry-blue-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 3, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "komondor",
@@ -574,42 +574,42 @@
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 122, group 8 (Retrievers); Parker clade Retriever.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "large-munsterlander",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 118, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leonberger",
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 145, group 2 (Pinscher and Schnauzer); Parker clade Mediterranean.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "levriero-meridionale",
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade Mediterranean.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lhasa-apso",
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 227, group 9 (Companion and Toy Dogs); Parker clade Asian Toy.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "maltese",
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 65, group 9 (Companion and Toy Dogs); Parker clade Poodle.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mastino-abruzzese",
@@ -634,7 +634,7 @@
 			"family": "mastiff",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 197, group 2 (Pinscher and Schnauzer); Parker clade European Mastiff.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "newfoundland",
@@ -650,84 +650,84 @@
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 272, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "norwegian-elkhound",
 			"family": "spitz",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 242, group 5 (Spitz and primitive types); Parker clade Nordic Spitz.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "norwich-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 72, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "old-english-sheepdog",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 16, group 1 (Sheepdogs and Cattledogs); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "otterhound",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 294, group 6 (Scent hounds and related breeds); Parker clade Scent Hound.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "papillon",
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 77, group 9 (Companion and Toy Dogs); Parker clade Toy Spitz. Toy breed, FCI group 9, Toy Spitz clade like the Brussels Griffon (companion).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "parson-russell-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 339, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pekingese",
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 207, group 9 (Companion and Toy Dogs); Parker clade Asian Toy.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pembroke-welsh-corgi",
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 39, group 1 (Sheepdogs and Cattledogs); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "peruvian-hairless-dog",
 			"family": "ancient",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 310, group 5 (Spitz and primitive types); Parker clade New World. Hairless American dog in the New World clade, like the Xoloitzcuintle (ancient).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "petit-basset-griffon-vendeen",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 67, group 6 (Scent hounds and related breeds); Parker clade Scent Hound.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pharaoh-hound",
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 248, group 5 (Spitz and primitive types); Parker clade Mediterranean. FCI group 5 primitive; Mediterranean clade like the Saluki.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "portuguese-water-dog",
@@ -743,7 +743,7 @@
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 56, group 1 (Sheepdogs and Cattledogs); Parker clade Hungarian.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pyrenean-mountain-dog",
@@ -759,7 +759,7 @@
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade Scent Hound.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rhodesian-ridgeback",
@@ -775,7 +775,7 @@
 			"family": "herding",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 156, group 1 (Sheepdogs and Cattledogs); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "samoyed",
@@ -791,21 +791,21 @@
 			"family": "spitz",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 83, group 1 (Sheepdogs and Cattledogs); Parker clade Toy Spitz. FCI group 1 but a small spitz type, Toy Spitz clade.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "scottish-deerhound",
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 164, group 10 (Sighthounds); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "scottish-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 73, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "shar-pei",
@@ -839,21 +839,21 @@
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 188, group 10 (Sighthounds); Parker clade Mediterranean.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "soft-coated-wheaten-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 40, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spinone-italiano",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 165, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "staffordshire-bull-terrier",
@@ -869,14 +869,14 @@
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 182, group 2 (Pinscher and Schnauzer); Parker clade Schnauzer. Schnauzer, like the Miniature Schnauzer (terrier).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "swedish-vallhund",
 			"family": "spitz",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 14, group 5 (Spitz and primitive types); Parker clade Nordic Spitz. Nordic Spitz clade, like the Icelandic Sheepdog (spitz).",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tibetan-mastiff",
@@ -892,7 +892,7 @@
 			"family": "companion",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 231, group 9 (Companion and Toy Dogs); Parker clade Asian Toy.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tibetan-terrier",
@@ -908,63 +908,63 @@
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade American Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "toy-manchester-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 71, group 3 (Terriers); Parker clade Pinscher.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vizsla",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 57, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "volpino-italiano",
 			"family": "spitz",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 195, group 5 (Spitz and primitive types); Parker clade Small Spitz.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weimaraner",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 99, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "west-highland-white-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 85, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "whippet",
 			"family": "sighthound",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 162, group 10 (Sighthounds); Parker clade UK Rural.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wire-fox-terrier",
 			"family": "terrier",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 169, group 3 (Terriers); Parker clade Terrier.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wirehaired-pointing-griffon",
 			"family": "hunting",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI 107, group 7 (Pointing Dogs); Parker clade Pointer Setter.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "xigou",

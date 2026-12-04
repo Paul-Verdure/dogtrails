@@ -576,7 +576,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Afghan Hound\" = FCI 228 \"AFGHAN HOUND\" (same name). Wikidata Q21080 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AHRT",
@@ -591,7 +591,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"American Hairless Terrier\": no FCI standard found in the export. Wikidata Q37508 found by label search.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AIRT",
@@ -605,7 +605,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Airedale Terrier\" = FCI 7 \"AIREDALE TERRIER\" (same name). Wikidata Q37617 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AMAL",
@@ -619,7 +619,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Alaskan Malamute\" = FCI 243 \"ALASKAN MALAMUTE\" (same name). Wikidata Q21206 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AMST",
@@ -633,7 +633,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"American Staffordshire Terrier\" = FCI 286 \"AMERICAN STAFFORDSHIRE TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 286.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "ANAT",
@@ -668,7 +668,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Australian Cattle Dog\" = FCI 287 \"AUSTRALIAN CATTLE DOG\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 287.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AUSS",
@@ -682,7 +682,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Australian Shepherd\" = FCI 342 \"AUSTRALIAN SHEPHERD\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 342.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AUST",
@@ -696,7 +696,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Australian Terrier\" = FCI 8 \"AUSTRALIAN TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 8.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AZWK",
@@ -710,7 +710,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Azawakh\" = FCI 307 \"AZAWAKH\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 307.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BEDT",
@@ -724,7 +724,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Bedlington Terrier\" = FCI 9 \"BEDLINGTON TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 9.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BELS",
@@ -761,7 +761,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Bearded Collie\" = FCI 271 \"BEARDED COLLIE\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 271.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BICH",
@@ -791,7 +791,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Bloodhound\" = FCI 84 \"BLOODHOUND\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 84.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BMAL",
@@ -828,7 +828,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Bernese Mountain Dog\" = FCI 45 \"BERNESE MOUNTAIN DOG\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 45.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BOER",
@@ -843,7 +843,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Boerboel\": no FCI standard found in the export. Wikidata Q37589 found by label search.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BORT",
@@ -857,7 +857,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Border Terrier\" = FCI 10 \"BORDER TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 10.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BORZ",
@@ -871,7 +871,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Borzoi\" = FCI 193 \"BORZOI - RUSSIAN HUNTING SIGHTHOUND\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 193.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BOST",
@@ -885,7 +885,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Boston Terrier\" = FCI 140 \"BOSTON TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 140.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BOUV",
@@ -899,7 +899,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Bouvier des Flandres\" = FCI 191 \"BOUVIER DES FLANDRES\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 191.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BOX",
@@ -913,7 +913,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Boxer\" = FCI 144 \"BOXER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 144.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BPIC",
@@ -927,7 +927,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Berger Picard\" = FCI 176 \"PICARDY SHEEPDOG\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 176.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BRIT",
@@ -941,7 +941,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Brittany\" = FCI 95 \"BRITTANY SPANIEL\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 95. FCI name is BRITTANY SPANIEL; AKC dropped \"Spaniel\" in 1982.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BRTR",
@@ -955,7 +955,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Black Russian Terrier\" = FCI 327 \"RUSSIAN BLACK TERRIER\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 327.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BSJI",
@@ -969,7 +969,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Basenji\" = FCI 43 \"BASENJI\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 43.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BULD",
@@ -983,7 +983,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Bulldog\" = FCI 149 \"BULLDOG\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 149.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BULM",
@@ -997,7 +997,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Bulmastiff\" = FCI 157 \"BULLMASTIFF\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 157.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BULT",
@@ -1011,7 +1011,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Bull Terrier\" = FCI 11 \"BULL TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 11.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "CAIR",
@@ -1025,7 +1025,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Cairn Terrier\" = FCI 4 \"CAIRN TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 4.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "CANE",
@@ -1039,7 +1039,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Cane Corso\" = FCI 343 \"ITALIAN CANE CORSO\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 343.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "CARD",
@@ -1053,7 +1053,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Cardigan Welsh Corgi\" = FCI 38 \"WELSH CORGI (CARDIGAN)\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 38.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "CCRT",
@@ -1067,7 +1067,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Curly Coated Retriever\" = FCI 110 \"CURLY COATED RETRIEVER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 110.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "CHIN",
@@ -1081,7 +1081,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Japanese Chin\" = FCI 206 \"JAPANESE CHIN\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 206.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "CIRN",
@@ -1095,7 +1095,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Cirneco dell'Etna\" = FCI 199 \"CIRNECO DELL'ETNA\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 199.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "CKCS",
@@ -1109,7 +1109,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Cavalier King Charles Spaniel\" = FCI 136 \"CAVALIER KING CHARLES SPANIEL\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 136.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "COLL",
@@ -1146,7 +1146,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Chinook\": no FCI standard found in the export. Wikidata Q37722 found by label search.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "COTO",
@@ -1160,7 +1160,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Coton du Tulear\" = FCI 283 \"COTON DE TULEAR\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 283.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "CPAT",
@@ -1207,7 +1207,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Dalmatian\" = FCI 153 \"DALMATIAN\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 153.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "DANE",
@@ -1221,7 +1221,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Great Dane\" = FCI 235 \"GREAT DANE\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 235.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "DDBX",
@@ -1235,7 +1235,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Dogue de Bordeaux\" = FCI 116 \"DOGUE DE BORDEAUX\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 116.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "DEER",
@@ -1249,7 +1249,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Scottish Deerhound\" = FCI 164 \"DEERHOUND\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 164. FCI name is DEERHOUND.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "DOBP",
@@ -1263,7 +1263,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Doberman Pinscher\" = FCI 143 \"DOBERMANN\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 143. Parker uses the AKC name \"Doberman Pinscher\"; FCI and Wikidata: Dobermann.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "ECKR",
@@ -1277,7 +1277,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"English Cocker Spaniel\" = FCI 5 \"ENGLISH COCKER SPANIEL\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 5.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "ESET",
@@ -1291,7 +1291,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"English Setter\" = FCI 2 \"ENGLISH SETTER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 2.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "ESSP",
@@ -1305,7 +1305,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"English Springer Spaniel\" = FCI 125 \"ENGLISH SPRINGER SPANIEL\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 125.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "EURA",
@@ -1319,7 +1319,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Eurasier\" = FCI 291 \"EURASIAN\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 291. FCI name is EURASIAN.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "FBUL",
@@ -1333,7 +1333,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"French Bulldog\" = FCI 101 \"FRENCH BULLDOG\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 101.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "FCR",
@@ -1347,7 +1347,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Flat-coated Retriever\" = FCI 121 \"FLAT COATED RETRIEVER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 121.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "FIEL",
@@ -1361,7 +1361,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Field Spaniel\" = FCI 123 \"FIELD SPANIEL\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 123.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "FINS",
@@ -1375,7 +1375,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Finish Spitz\" = FCI 49 \"FINNISH SPITZ\". Wikidata Q29195 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "FOXH",
@@ -1411,7 +1411,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Glen of Imaal Terrier\" = FCI 302 \"IRISH GLEN OF IMAAL TERRIER\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 302.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "GORD",
@@ -1425,7 +1425,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Gordon Setter\" = FCI 6 \"GORDON SETTER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 6.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "GPYR",
@@ -1439,7 +1439,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Great Pyrenees\" = FCI 137 \"PYRENEAN MOUNTAIN DOG\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 137. Parker uses the AKC name \"Great Pyrenees\".",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "GREE",
@@ -1453,7 +1453,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Greenland Sledge Dog\" = FCI 274 \"GREENLAND DOG\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 274.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "GREY",
@@ -1467,7 +1467,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Greyhound\" = FCI 158 \"GREYHOUND\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 158.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "GSMD",
@@ -1481,7 +1481,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Greater Swiss Mountain Dog\" = FCI 58 \"GREAT SWISS MOUNTAIN DOG\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 58.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "GSNZ",
@@ -1495,7 +1495,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Giant Schnauzer\" = FCI 181 \"GIANT SCHNAUZER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 181.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "GWHP",
@@ -1509,7 +1509,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"German Wirehaired Pointer\" = FCI 98 \"GERMAN WIRE- HAIRED POINTING DOG\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 98.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "HAVA",
@@ -1523,7 +1523,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Havanese\" = FCI 250 \"HAVANESE\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 250.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "HUSK",
@@ -1537,7 +1537,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Siberian Husky\" = FCI 270 \"SIBERIAN HUSKY\" (same name). Wikidata Q39295 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "IBIZ",
@@ -1551,7 +1551,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Ibizan Hound\" = FCI 89 \"IBIZAN PODENCO\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 89.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "INCA",
@@ -1581,7 +1581,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Irish Setter\" = FCI 120 \"IRISH RED SETTER\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 120. FCI name is IRISH RED SETTER.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "ITGY",
@@ -1595,7 +1595,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Italian Greyhound\" = FCI 200 \"ITALIAN SIGHTHOUND\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 200.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "IWOF",
@@ -1609,7 +1609,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Irish Wolfhound\" = FCI 160 \"IRISH WOLFHOUND\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 160.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "IWSP",
@@ -1623,7 +1623,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Irish Water Spaniel\" = FCI 124 \"IRISH WATER SPANIEL\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 124.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "JACK",
@@ -1681,7 +1681,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Kelpie\" = FCI 293 \"AUSTRALIAN KELPIE\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 293.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "KERY",
@@ -1695,7 +1695,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Kerry Blue Terrier\" = FCI 3 \"KERRY BLUE TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 3.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "KOMO",
@@ -1709,7 +1709,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Komondor\" = FCI 53 \"KOMONDOR\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 53.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "KUVZ",
@@ -1723,7 +1723,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Kuvasz\" = FCI 54 \"KUVASZ\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 54.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "LAB",
@@ -1737,7 +1737,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Labrador Retriever\" = FCI 122 \"LABRADOR RETRIEVER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 122.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "LEON",
@@ -1751,7 +1751,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Leonberger\" = FCI 145 \"LEONBERGER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 145.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "LHSA",
@@ -1765,7 +1765,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Lhasa Apso\" = FCI 227 \"LHASA APSO\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 227.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "LVMD",
@@ -1819,7 +1819,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Maltese\" = FCI 65 \"MALTESE\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 65.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "MBLT",
@@ -1833,7 +1833,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Miniature Bull Terrier\" = FCI 359 \"MINIATURE BULL TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 359.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "MNTY",
@@ -1874,7 +1874,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Neapolitan Mastiff\" = FCI 197 \"NEAPOLITAN MASTIFF\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 197.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "NELK",
@@ -1910,7 +1910,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Newfoundland\" = FCI 50 \"NEWFOUNDLAND\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 50.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "NORF",
@@ -1924,7 +1924,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Norfolk Terrier\" = FCI 272 \"NORFOLK TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 272.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "NOWT",
@@ -1938,7 +1938,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Norwich Terrier\" = FCI 72 \"NORWICH TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 72.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "OES",
@@ -1952,7 +1952,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Old English Sheepdog\" = FCI 16 \"OLD ENGLISH SHEEPDOG\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 16.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "OTTR",
@@ -1966,7 +1966,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Otter Hound\" = FCI 294 \"OTTERHOUND\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 294.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "PAPI",
@@ -1996,7 +1996,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Parsons Russell Terrier\" = FCI 339 \"PARSON RUSSELL TERRIER\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 339.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "PBGV",
@@ -2010,7 +2010,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Petit Basset Greffon Vendeen\" = FCI 67 \"PETIT BASSET GRIFFON VENDEEN\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 67.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "PEKE",
@@ -2024,7 +2024,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Pekingese\" = FCI 207 \"PEKINGESE\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 207.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "PEMB",
@@ -2038,7 +2038,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Pembroke Welsh Corgi\" = FCI 39 \"WELSH CORGI (PEMBROKE)\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 39.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "PHAR",
@@ -2052,7 +2052,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Pharoah Hound\" = FCI 248 \"PHARAOH HOUND\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 248.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "PTWD",
@@ -2066,7 +2066,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Portuguese Water Dog\" = FCI 37 \"PORTUGUESE WATER DOG\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 37.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "PUMI",
@@ -2080,7 +2080,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Pumi\" = FCI 56 \"PUMI\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 56.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "REDB",
@@ -2095,7 +2095,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Redbone Coonhound\": no FCI standard found in the export. Wikidata Q38820 found by label search.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "RHOD",
@@ -2109,7 +2109,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Rhodesian Ridgeback\" = FCI 146 \"RHODESIAN RIDGEBACK\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 146.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SAMO",
@@ -2123,7 +2123,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Samoyed\" = FCI 212 \"SAMOYED\" (same name). Wikidata Q39002 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SCOT",
@@ -2137,7 +2137,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Scottish Terrier\" = FCI 73 \"SCOTTISH TERRIER\" (same name). Wikidata Q39035 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SCWT",
@@ -2151,7 +2151,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Soft Coated Wheaten Terrier\" = FCI 40 \"IRISH SOFT COATED WHEATEN TERRIER\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 40.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SHAR",
@@ -2165,7 +2165,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Chinese Shar-pei\" = FCI 309 \"SHAR PEI\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 309.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SHIB",
@@ -2179,7 +2179,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Shiba Inu\" = FCI 257 \"SHIBA\". Wikidata Q39315 found by label search: it carries no FCI catalogue code. FCI name is SHIBA.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SILK",
@@ -2193,7 +2193,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Silky Terrier\" = FCI 236 \"AUSTRALIAN SILKY TERRIER\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 236. Parker uses the AKC name \"Silky Terrier\".",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SKIP",
@@ -2207,7 +2207,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Schipperke\" = FCI 83 \"SCHIPPERKE\" (same name). Wikidata Q39010 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SLOU",
@@ -2221,7 +2221,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Sloughi\" = FCI 188 \"SLOUGHI\" (same name). Wikidata Q37925 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SPIN",
@@ -2235,7 +2235,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Spinone Italiano\" = FCI 165 \"ITALIAN SPINONE\". Wikidata Q39161 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SSNZ",
@@ -2249,7 +2249,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Standard Schnauzer\" = FCI 182 \"SCHNAUZER\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 182. FCI name is SCHNAUZER (the standard size).",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "STAF",
@@ -2263,7 +2263,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Stafforshire Bull Terrier\" = FCI 76 \"STAFFORDSHIRE BULL TERRIER\". Wikidata Q39285 found by label search: it carries no FCI catalogue code.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "SVAL",
@@ -2277,7 +2277,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Swedish Valhund\" = FCI 14 \"SWEDISH VALLHUND\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 14.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "TIBM",
@@ -2291,7 +2291,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Tibetan Mastiff\" = FCI 230 \"TIBETAN MASTIFF\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 230.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "TIBS",
@@ -2305,7 +2305,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Tibetan Spaniel\" = FCI 231 \"TIBETAN SPANIEL\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 231.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "TIBT",
@@ -2319,7 +2319,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Tibetan Terrier\" = FCI 209 \"TIBETAN TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 209.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "TURV",
@@ -2357,7 +2357,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Toy Fox Terrier\": no FCI standard found in the export. Wikidata Q37510 found by label search.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "VIZS",
@@ -2371,7 +2371,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Vizsla\" = FCI 57 \"HUNGARIAN SHORT-HAIRED POINTER (VIZSLA)\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 57.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "VPIN",
@@ -2385,7 +2385,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Volpino Italiano\" = FCI 195 \"ITALIAN VOLPINO\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 195.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "WEIM",
@@ -2399,7 +2399,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Weimaraner\" = FCI 99 \"WEIMARANER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 99.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "WFOX",
@@ -2413,7 +2413,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Wire Fox Terrier\" = FCI 169 \"FOX TERRIER (WIRE)\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 169.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "WHIP",
@@ -2427,7 +2427,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Whippet\" = FCI 162 \"WHIPPET\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 162.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "WHPG",
@@ -2441,7 +2441,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Wirehaired Pointing Griffon\" = FCI 107 \"WIRE-HAIRED POINTING GRIFFON KORTHALS\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 107.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "WHWT",
@@ -2455,7 +2455,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"West Highland White Terrier\" = FCI 85 \"WEST HIGHLAND WHITE TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 85.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "XIGO",
@@ -2470,7 +2470,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Xigou\": no FCI standard found in the export. Wikidata Q10874713 found by label search.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "YORK",
@@ -2484,7 +2484,7 @@
 			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Yorkshire Terrier\" = FCI 86 \"YORKSHIRE TERRIER\" (same name). Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 86.",
 			"doubts": [],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "LMUN",

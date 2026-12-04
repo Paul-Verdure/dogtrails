@@ -20,7 +20,7 @@
 		]
 	},
 	"generatedBy": "scripts/merge-fci.ts",
-	"generatedAt": "2026-12-04T09:34:38.040Z",
+	"generatedAt": "2026-12-04T10:19:59.597Z",
 	"breeds": [
 		{
 			"id": "afghan-hound",
@@ -2196,11 +2196,11 @@
 		{
 			"id": "berger-picard",
 			"names": {
-				"en": "Picardy Shepherd",
+				"en": "Berger Picard",
 				"fr": "Berger picard",
 				"nl": "Picardische herdershond",
-				"wikidataEn": null,
-				"enSourceId": "wikidata-q37635",
+				"wikidataEn": "Picardy Shepherd",
+				"enSourceId": "dogtrails-display-names",
 				"sourceId": "wikidata-q37635"
 			},
 			"wikidata": "Q37635",
@@ -2270,6 +2270,13 @@
 					"kind": "wikidata",
 					"citation": "Wikidata Q37635 (Picardy Shepherd)",
 					"url": "https://www.wikidata.org/wiki/Q37635",
+					"retrieved": "2026-11-09"
+				},
+				{
+					"id": "dogtrails-display-names",
+					"kind": "editorial",
+					"citation": "Dogtrails display names, data/manual/display-names.json: Wikidata label \"Picardy Shepherd\". Parker and AKC: Berger Picard; FCI 176 Berger de Picardie. Approved by Paul 2026-12-04.",
+					"path": "data/manual/display-names.json",
 					"retrieved": "2026-11-09"
 				},
 				{
@@ -12801,11 +12808,11 @@
 		{
 			"id": "shar-pei",
 			"names": {
-				"en": "Shar Pei",
+				"en": "Chinese Shar-Pei",
 				"fr": "Shar Pei",
 				"nl": "Shar-pei",
-				"wikidataEn": null,
-				"enSourceId": "wikidata-q38972",
+				"wikidataEn": "Shar Pei",
+				"enSourceId": "dogtrails-display-names",
 				"sourceId": "wikidata-q38972"
 			},
 			"wikidata": "Q38972",
@@ -12875,6 +12882,13 @@
 					"kind": "wikidata",
 					"citation": "Wikidata Q38972 (Shar Pei)",
 					"url": "https://www.wikidata.org/wiki/Q38972",
+					"retrieved": "2026-11-09"
+				},
+				{
+					"id": "dogtrails-display-names",
+					"kind": "editorial",
+					"citation": "Dogtrails display names, data/manual/display-names.json: Wikidata label \"Shar Pei\". Parker: Chinese Shar-pei; FCI 309 Shar Pei (China). Approved by Paul 2026-12-04.",
+					"path": "data/manual/display-names.json",
 					"retrieved": "2026-11-09"
 				},
 				{

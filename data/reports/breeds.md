@@ -7,137 +7,100 @@ Wikidata P495 and docs/PLAN.md are cross-checks only. Places of data/manual/orig
 
 ## Flags (reported, not resolved)
 
-- **afghan-hound**: family "sighthound" is a draft (data/manual/families.json); 2 P18 images, first one kept: AKC Helena Fall Dog Show 2011.jpg, Afghan Hound in Tallinn.JPG
-- **airedale-terrier**: family "terrier" is a draft (data/manual/families.json)
+- **afghan-hound**: 2 P18 images, first one kept: AKC Helena Fall Dog Show 2011.jpg, Afghan Hound in Tallinn.JPG
 - **alaskan-malamute**: P495 Alaska (no ISO) differs from FCI "UNITED STATES OF AMERICA"
 - **american-akita**: P495 United States (US) differs from FCI "JAPAN"; AKIT: 2 open doubt(s) in data/manual/breed-names.json
 - **american-cocker-spaniel**: 2 P18 images, first one kept: AmericanCockerSpaniel wb.jpg, Cocker Spaniel Puppy.jpg
-- **american-eskimo-dog**: family "spitz" is a draft (data/manual/families.json); no FCI number: origin from Wikidata P495; AESK: 1 open doubt(s) in data/manual/breed-names.json
-- **american-hairless-terrier**: family "terrier" is a draft (data/manual/families.json); no FCI number: origin from Wikidata P495
+- **american-eskimo-dog**: no FCI number: origin from Wikidata P495; AESK: 1 open doubt(s) in data/manual/breed-names.json
+- **american-hairless-terrier**: no FCI number: origin from Wikidata P495
 - **anatolian-shepherd**: ANAT: 1 open doubt(s) in data/manual/breed-names.json
-- **australian-cattle-dog**: family "herding" is a draft (data/manual/families.json)
-- **australian-kelpie**: family "herding" is a draft (data/manual/families.json)
-- **australian-shepherd**: family "herding" is a draft (data/manual/families.json); P495 Australia (AU), United States (US) differs from FCI "UNITED STATES OF AMERICA"
-- **australian-silky-terrier**: family "terrier" is a draft (data/manual/families.json); no P495 on Wikidata
-- **australian-terrier**: family "terrier" is a draft (data/manual/families.json)
-- **azawakh**: family "sighthound" is a draft (data/manual/families.json)
-- **basenji**: family "ancient" is a draft (data/manual/families.json); P495 Democratic Republic of the Congo (CD) differs from FCI "CENTRAL AFRICA"
+- **australian-shepherd**: P495 Australia (AU), United States (US) differs from FCI "UNITED STATES OF AMERICA"
+- **australian-silky-terrier**: no P495 on Wikidata
+- **basenji**: P495 Democratic Republic of the Congo (CD) differs from FCI "CENTRAL AFRICA"
 - **basset-hound**: P495 France (FR) differs from FCI "GREAT BRITAIN"
-- **bearded-collie**: family "herding" is a draft (data/manual/families.json); P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
-- **bedlington-terrier**: family "terrier" is a draft (data/manual/families.json); P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **belgian-groenendael**: family "herding" is a draft (data/manual/families.json); BELS: 2 open doubt(s) in data/manual/breed-names.json
-- **belgian-malinois**: family "herding" is a draft (data/manual/families.json); 2 P18 images, first one kept: Grupp 1, BELGISK VALLHUND, MALINOIS, Krokasmedens Epic (24014622180).jpg, HMKC Christmas Fun Run 2012 (8265428196).jpg; BMAL: 2 open doubt(s) in data/manual/breed-names.json
-- **belgian-tervuren**: family "herding" is a draft (data/manual/families.json); TURV: 2 open doubt(s) in data/manual/breed-names.json
-- **berger-picard**: family "herding" is a draft (data/manual/families.json)
-- **bernese-mountain-dog**: family "mastiff" is a draft (data/manual/families.json)
-- **bichon-frise**: family "companion" is a draft (data/manual/families.json); 2 P18 images, first one kept: Bichon Frisé - studdogbichon.jpg, Bichon Frisé sitting.jpg; no P495 on Wikidata; BICH: 1 open doubt(s) in data/manual/breed-names.json
+- **bearded-collie**: P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
+- **bedlington-terrier**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
+- **belgian-groenendael**: BELS: 2 open doubt(s) in data/manual/breed-names.json
+- **belgian-malinois**: 2 P18 images, first one kept: Grupp 1, BELGISK VALLHUND, MALINOIS, Krokasmedens Epic (24014622180).jpg, HMKC Christmas Fun Run 2012 (8265428196).jpg; BMAL: 2 open doubt(s) in data/manual/breed-names.json
+- **belgian-tervuren**: TURV: 2 open doubt(s) in data/manual/breed-names.json
+- **bichon-frise**: 2 P18 images, first one kept: Bichon Frisé - studdogbichon.jpg, Bichon Frisé sitting.jpg; no P495 on Wikidata; BICH: 1 open doubt(s) in data/manual/breed-names.json
 - **black-russian-terrier**: 2 P18 images, first one kept: Malahovkaja Serenada.jpg, Russianblack.jpg; P495 Soviet Union (SU) differs from FCI "RUSSIAN FEDERATION"
-- **bloodhound**: family "hunting" is a draft (data/manual/families.json)
-- **boerboel**: family "mastiff" is a draft (data/manual/families.json); no FCI number: origin from Wikidata P495
+- **boerboel**: no FCI number: origin from Wikidata P495
 - **border-collie**: P495 United Kingdom (GB), Scotland (no ISO), England (no ISO) differs from FCI "GREAT BRITAIN"
-- **border-terrier**: family "terrier" is a draft (data/manual/families.json)
-- **bouvier-des-flandres**: family "herding" is a draft (data/manual/families.json); P495 Belgium (BE) differs from FCI "BELGIUM, FRANCE"
-- **boxer**: family "mastiff" is a draft (data/manual/families.json); P495 German Empire (no ISO) differs from FCI "GERMANY"
-- **brittany**: family "hunting" is a draft (data/manual/families.json); P495 Brittany (no ISO) differs from FCI "FRANCE"
+- **bouvier-des-flandres**: P495 Belgium (BE) differs from FCI "BELGIUM, FRANCE"
+- **boxer**: P495 German Empire (no ISO) differs from FCI "GERMANY"
+- **brittany**: P495 Brittany (no ISO) differs from FCI "FRANCE"
 - **brussels-griffon**: BRUS: 3 open doubt(s) in data/manual/breed-names.json
 - **bull-terrier**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **bulldog**: family "mastiff" is a draft (data/manual/families.json)
-- **bullmastiff**: family "mastiff" is a draft (data/manual/families.json)
-- **cairn-terrier**: family "terrier" is a draft (data/manual/families.json); P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
-- **cane-corso**: family "mastiff" is a draft (data/manual/families.json); 2 P18 images, first one kept: Anita Cane Corso Italiano allevato in Italia.jpg, FINLEY DE LA MIRAGE DE TORRELLAS 01.jpg
-- **cane-paratore**: family "herding" is a draft (data/manual/families.json); display name "Cane Paratore" not reviewed (data/manual/display-names.json); no FCI number and no Wikidata P495: origin left empty (no source); CPAT: 1 open doubt(s) in data/manual/breed-names.json
-- **cardigan-welsh-corgi**: family "herding" is a draft (data/manual/families.json); P495 Wales (no ISO) differs from FCI "GREAT BRITAIN"
-- **cavalier-king-charles-spaniel**: family "companion" is a draft (data/manual/families.json); 2 P18 images, first one kept: Betty Verdure.Photo Ph.BRIZARD.JPG, CavalierKgChas2 wb.jpg
+- **cairn-terrier**: P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
+- **cane-corso**: 2 P18 images, first one kept: Anita Cane Corso Italiano allevato in Italia.jpg, FINLEY DE LA MIRAGE DE TORRELLAS 01.jpg
+- **cane-paratore**: no FCI number and no Wikidata P495: origin left empty (no source); CPAT: 1 open doubt(s) in data/manual/breed-names.json
+- **cardigan-welsh-corgi**: P495 Wales (no ISO) differs from FCI "GREAT BRITAIN"
+- **cavalier-king-charles-spaniel**: 2 P18 images, first one kept: Betty Verdure.Photo Ph.BRIZARD.JPG, CavalierKgChas2 wb.jpg
 - **chinook**: no FCI number: origin from Wikidata P495
-- **coton-de-tulear**: family "companion" is a draft (data/manual/families.json)
-- **curly-coated-retriever**: family "hunting" is a draft (data/manual/families.json)
-- **dachshund**: family "hunting" is a draft (data/manual/families.json); DACH: 1 open doubt(s) in data/manual/breed-names.json
-- **dogue-de-bordeaux**: family "mastiff" is a draft (data/manual/families.json)
-- **english-cocker-spaniel**: family "hunting" is a draft (data/manual/families.json); no P495 on Wikidata
-- **english-foxhound**: family "hunting" is a draft (data/manual/families.json); P495 England (no ISO) differs from FCI "GREAT BRITAIN"; FOXH: 1 open doubt(s) in data/manual/breed-names.json
-- **english-setter**: family "hunting" is a draft (data/manual/families.json); P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **english-springer-spaniel**: family "hunting" is a draft (data/manual/families.json); no P495 on Wikidata
-- **field-spaniel**: family "hunting" is a draft (data/manual/families.json); P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **flat-coated-retriever**: family "hunting" is a draft (data/manual/families.json); 2 P18 images, first one kept: Flat Coated Retriever - black.jpg, Flat Coated Retriever.jpg
+- **dachshund**: DACH: 1 open doubt(s) in data/manual/breed-names.json
+- **english-cocker-spaniel**: no P495 on Wikidata
+- **english-foxhound**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"; FOXH: 1 open doubt(s) in data/manual/breed-names.json
+- **english-setter**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
+- **english-springer-spaniel**: no P495 on Wikidata
+- **field-spaniel**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
+- **flat-coated-retriever**: 2 P18 images, first one kept: Flat Coated Retriever - black.jpg, Flat Coated Retriever.jpg
 - **german-shorthaired-pointer**: 2 P18 images, first one kept: Duitse staande korthaar 10-10-1.jpg, Duitse staande korthaar 10-10-2.jpg
 - **german-spitz**: POM: 1 open doubt(s) in data/manual/breed-names.json
-- **german-wirehaired-pointer**: family "hunting" is a draft (data/manual/families.json)
 - **giant-schnauzer**: 2 P18 images, first one kept: Bvdb-riesen schnauzer.jpg, Stablemaster's NORTHERN HOPE(Poznan2006).jpg
-- **glen-of-imaal-terrier**: family "terrier" is a draft (data/manual/families.json)
 - **golden-retriever**: P495 United Kingdom (GB), Scotland (no ISO) differs from FCI "GREAT BRITAIN"
-- **gordon-setter**: family "hunting" is a draft (data/manual/families.json); P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
-- **great-dane**: family "mastiff" is a draft (data/manual/families.json)
-- **greater-swiss-mountain-dog**: family "mastiff" is a draft (data/manual/families.json)
-- **greyhound**: family "sighthound" is a draft (data/manual/families.json)
-- **havanese**: family "companion" is a draft (data/manual/families.json)
-- **ibizan-hound**: family "sighthound" is a draft (data/manual/families.json); 2 P18 images, first one kept: AdemasAout2021.ret.jpg, Podenco z ibizy 645.jpg; P495 Ibiza (no ISO) differs from FCI "SPAIN"
-- **irish-setter**: family "hunting" is a draft (data/manual/families.json); P495 Ireland (no ISO) differs from FCI "IRELAND"
+- **gordon-setter**: P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
+- **ibizan-hound**: 2 P18 images, first one kept: AdemasAout2021.ret.jpg, Podenco z ibizy 645.jpg; P495 Ibiza (no ISO) differs from FCI "SPAIN"
+- **irish-setter**: P495 Ireland (no ISO) differs from FCI "IRELAND"
 - **irish-terrier**: no P495 on Wikidata
-- **irish-water-spaniel**: family "hunting" is a draft (data/manual/families.json); no P495 on Wikidata
-- **irish-wolfhound**: family "sighthound" is a draft (data/manual/families.json); display name "Irish Wolfhound" not reviewed (data/manual/display-names.json); P495 Ireland (no ISO) differs from FCI "IRELAND"
-- **italian-greyhound**: family "sighthound" is a draft (data/manual/families.json)
-- **jack-russell-terrier**: family "terrier" is a draft (data/manual/families.json); P495 Australia (AU), United Kingdom (GB) differs from FCI "GREAT BRITAIN"; JACK: 1 open doubt(s) in data/manual/breed-names.json
-- **japanese-chin**: family "companion" is a draft (data/manual/families.json)
-- **keeshond**: family "spitz" is a draft (data/manual/families.json); P495 Germany (DE), Netherlands (no ISO) differs from FCI "GERMANY"; KEES: 1 open doubt(s) in data/manual/breed-names.json
-- **kerry-blue-terrier**: family "terrier" is a draft (data/manual/families.json); no P495 on Wikidata
+- **irish-water-spaniel**: no P495 on Wikidata
+- **irish-wolfhound**: P495 Ireland (no ISO) differs from FCI "IRELAND"
+- **jack-russell-terrier**: P495 Australia (AU), United Kingdom (GB) differs from FCI "GREAT BRITAIN"; JACK: 1 open doubt(s) in data/manual/breed-names.json
+- **keeshond**: P495 Germany (DE), Netherlands (no ISO) differs from FCI "GERMANY"; KEES: 1 open doubt(s) in data/manual/breed-names.json
+- **kerry-blue-terrier**: no P495 on Wikidata
 - **komondor**: 2 P18 images, first one kept: Komondor Westminster Dog Show crop.jpg, Komondor dog breed.jpg
-- **labrador-retriever**: family "hunting" is a draft (data/manual/families.json); P495 United Kingdom (GB), England (no ISO), Canada (CA) differs from FCI "GREAT BRITAIN"
-- **large-munsterlander**: family "hunting" is a draft (data/manual/families.json); LMUN: 1 open doubt(s) in data/manual/breed-names.json
-- **leonberger**: family "mastiff" is a draft (data/manual/families.json)
-- **levriero-meridionale**: family "sighthound" is a draft (data/manual/families.json); display name "Levriero Meridionale" not reviewed (data/manual/display-names.json); no FCI number and no Wikidata P495: origin left empty (no source); LVMD: 1 open doubt(s) in data/manual/breed-names.json
-- **lhasa-apso**: family "companion" is a draft (data/manual/families.json); P495 Tibet (no ISO) differs from FCI "Tibet (China)"
-- **maltese**: family "companion" is a draft (data/manual/families.json); no P495 on Wikidata
+- **labrador-retriever**: P495 United Kingdom (GB), England (no ISO), Canada (CA) differs from FCI "GREAT BRITAIN"
+- **large-munsterlander**: LMUN: 1 open doubt(s) in data/manual/breed-names.json
+- **levriero-meridionale**: no FCI number and no Wikidata P495: origin left empty (no source); LVMD: 1 open doubt(s) in data/manual/breed-names.json
+- **lhasa-apso**: P495 Tibet (no ISO) differs from FCI "Tibet (China)"
+- **maltese**: no P495 on Wikidata
 - **mastiff**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"; MAST: 1 open doubt(s) in data/manual/breed-names.json
 - **mastino-abruzzese**: no FCI number: origin from Wikidata P495; MAAB: 1 open doubt(s) in data/manual/breed-names.json
 - **miniature-bull-terrier**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
 - **miniature-pinscher**: 2 P18 images, first one kept: Grupp 2 DVÄRGPINCHER, Pincerella’s Rinaldo Rosso (24260846206).jpg, Zwergpinscher adult Ch. Mirzan del Piervez.jpg
-- **neapolitan-mastiff**: family "mastiff" is a draft (data/manual/families.json); P495 Ancient Rome (no ISO) differs from FCI "ITALY"
-- **newfoundland**: display name "Newfoundland" not reviewed (data/manual/display-names.json); no P495 on Wikidata
-- **norfolk-terrier**: family "terrier" is a draft (data/manual/families.json)
-- **norwegian-elkhound**: family "spitz" is a draft (data/manual/families.json); NELK: 1 open doubt(s) in data/manual/breed-names.json
-- **norwich-terrier**: family "terrier" is a draft (data/manual/families.json); P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **old-english-sheepdog**: family "herding" is a draft (data/manual/families.json); display name "Old English Sheepdog" not reviewed (data/manual/display-names.json); P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **otterhound**: family "hunting" is a draft (data/manual/families.json)
-- **papillon**: family "companion" is a draft (data/manual/families.json); P495 Belgium (BE) differs from FCI "BELGIUM, FRANCE"; PAPI: 1 open doubt(s) in data/manual/breed-names.json
-- **parson-russell-terrier**: family "terrier" is a draft (data/manual/families.json)
-- **pekingese**: family "companion" is a draft (data/manual/families.json)
-- **pembroke-welsh-corgi**: family "herding" is a draft (data/manual/families.json); P495 Wales (no ISO) differs from FCI "GREAT BRITAIN"
-- **peruvian-hairless-dog**: family "ancient" is a draft (data/manual/families.json); INCA: 1 open doubt(s) in data/manual/breed-names.json
-- **petit-basset-griffon-vendeen**: family "hunting" is a draft (data/manual/families.json)
-- **pharaoh-hound**: family "sighthound" is a draft (data/manual/families.json); P495 Egypt (EG) differs from FCI "MALTA"
+- **neapolitan-mastiff**: P495 Ancient Rome (no ISO) differs from FCI "ITALY"
+- **newfoundland**: no P495 on Wikidata
+- **norwegian-elkhound**: NELK: 1 open doubt(s) in data/manual/breed-names.json
+- **norwich-terrier**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
+- **old-english-sheepdog**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
+- **papillon**: P495 Belgium (BE) differs from FCI "BELGIUM, FRANCE"; PAPI: 1 open doubt(s) in data/manual/breed-names.json
+- **pembroke-welsh-corgi**: P495 Wales (no ISO) differs from FCI "GREAT BRITAIN"
+- **peruvian-hairless-dog**: INCA: 1 open doubt(s) in data/manual/breed-names.json
+- **pharaoh-hound**: P495 Egypt (EG) differs from FCI "MALTA"
 - **poodle**: 2 P18 images, first one kept: Miniature Poodle (Hungary).jpg, Miniature poodle.jpg; no P495 on Wikidata; MPOO: 2 open doubt(s) in data/manual/breed-names.json; TPOO: 1 open doubt(s) in data/manual/breed-names.json
-- **portuguese-water-dog**: display name "Portuguese Water Dog" not reviewed (data/manual/display-names.json)
 - **pug**: P495 China (no ISO) differs from FCI "CHINA"
-- **pumi**: family "herding" is a draft (data/manual/families.json)
 - **pyrenean-mountain-dog**: P495 Spain (ES) differs from FCI "FRANCE"
 - **rat-terrier**: no FCI number: origin from Wikidata P495; RATT: 1 open doubt(s) in data/manual/breed-names.json
-- **redbone-coonhound**: family "hunting" is a draft (data/manual/families.json); no FCI number: origin from Wikidata P495
+- **redbone-coonhound**: no FCI number: origin from Wikidata P495
 - **rhodesian-ridgeback**: P495 Rhodesia (no ISO) differs from FCI "SOUTH AFRICA"
-- **rough-collie**: family "herding" is a draft (data/manual/families.json); 2 P18 images, first one kept: AmericanCollie2.jpg, Rough Collie head.jpg; COLL: 1 open doubt(s) in data/manual/breed-names.json
+- **rough-collie**: 2 P18 images, first one kept: AmericanCollie2.jpg, Rough Collie head.jpg; COLL: 1 open doubt(s) in data/manual/breed-names.json
 - **saint-bernard**: no P495 on Wikidata
 - **saluki**: P495 Arabian Peninsula (no ISO) differs from FCI "MIDDLE EAST"; SALU: 2 open doubt(s) in data/manual/breed-names.json
 - **samoyed**: no P495 on Wikidata
-- **schipperke**: family "spitz" is a draft (data/manual/families.json); 2 P18 images, first one kept: Schipperke0001.jpg, Schipperke1.jpg
-- **scottish-deerhound**: family "sighthound" is a draft (data/manual/families.json); 2 P18 images, first one kept: Deerhound 305.jpg, Grupp 10, SKOTSK HJORTHUND, SEJV-12 SE UCH Necesse’s Ars Amandi (23664806293).jpg; P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
-- **scottish-terrier**: family "terrier" is a draft (data/manual/families.json); P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
+- **schipperke**: 2 P18 images, first one kept: Schipperke0001.jpg, Schipperke1.jpg
+- **scottish-deerhound**: 2 P18 images, first one kept: Deerhound 305.jpg, Grupp 10, SKOTSK HJORTHUND, SEJV-12 SE UCH Necesse’s Ars Amandi (23664806293).jpg; P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
+- **scottish-terrier**: P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
 - **siberian-husky**: P495 Siberia (no ISO) differs from FCI "UNITED STATES OF AMERICA"
-- **sloughi**: family "sighthound" is a draft (data/manual/families.json); P495 North Africa (no ISO) differs from FCI "MOROCCO"
-- **soft-coated-wheaten-terrier**: family "terrier" is a draft (data/manual/families.json); no P495 on Wikidata
-- **spinone-italiano**: family "hunting" is a draft (data/manual/families.json)
+- **sloughi**: P495 North Africa (no ISO) differs from FCI "MOROCCO"
+- **soft-coated-wheaten-terrier**: no P495 on Wikidata
 - **staffordshire-bull-terrier**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **standard-schnauzer**: family "terrier" is a draft (data/manual/families.json)
-- **swedish-vallhund**: family "spitz" is a draft (data/manual/families.json)
-- **tibetan-spaniel**: family "companion" is a draft (data/manual/families.json); P495 Tibet (no ISO) differs from FCI "Tibet (China)"
+- **tibetan-spaniel**: P495 Tibet (no ISO) differs from FCI "Tibet (China)"
 - **tibetan-terrier**: P495 Tibet (no ISO) differs from FCI "Tibet (China)"
-- **toy-fox-terrier**: family "terrier" is a draft (data/manual/families.json); no FCI number: origin from Wikidata P495
-- **toy-manchester-terrier**: family "terrier" is a draft (data/manual/families.json); P495 United States (US) differs from FCI "GREAT BRITAIN"; MNTY: 1 open doubt(s) in data/manual/breed-names.json
-- **vizsla**: family "hunting" is a draft (data/manual/families.json)
-- **volpino-italiano**: family "spitz" is a draft (data/manual/families.json)
-- **weimaraner**: family "hunting" is a draft (data/manual/families.json)
-- **west-highland-white-terrier**: family "terrier" is a draft (data/manual/families.json); P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
-- **whippet**: family "sighthound" is a draft (data/manual/families.json); P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **wire-fox-terrier**: family "terrier" is a draft (data/manual/families.json); P495 England (no ISO) differs from FCI "GREAT BRITAIN"
-- **wirehaired-pointing-griffon**: family "hunting" is a draft (data/manual/families.json)
+- **toy-fox-terrier**: no FCI number: origin from Wikidata P495
+- **toy-manchester-terrier**: P495 United States (US) differs from FCI "GREAT BRITAIN"; MNTY: 1 open doubt(s) in data/manual/breed-names.json
+- **west-highland-white-terrier**: P495 Scotland (no ISO) differs from FCI "GREAT BRITAIN"
+- **whippet**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
+- **wire-fox-terrier**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
 - **xigou**: no FCI number and no Wikidata P495: origin left empty (no source)
 - **xoloitzcuintle**: XOLO: 2 open doubt(s) in data/manual/breed-names.json; MXOL: 3 open doubt(s) in data/manual/breed-names.json
 - **yorkshire-terrier**: P495 England (no ISO) differs from FCI "GREAT BRITAIN"
