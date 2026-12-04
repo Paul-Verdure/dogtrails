@@ -20,7 +20,7 @@
 		]
 	},
 	"generatedBy": "scripts/merge-fci.ts",
-	"generatedAt": "2026-12-04T09:32:27.856Z",
+	"generatedAt": "2026-12-04T09:34:38.040Z",
 	"breeds": [
 		{
 			"id": "afghan-hound",
@@ -8573,7 +8573,7 @@
 				"sourceId": "parker2017"
 			},
 			"family": {
-				"id": "herding",
+				"id": "mastiff",
 				"sourceId": "dogtrails-families"
 			},
 			"origin": {
@@ -8668,7 +8668,7 @@
 				"sourceId": "parker2017"
 			},
 			"family": {
-				"id": "herding",
+				"id": "mastiff",
 				"sourceId": "dogtrails-families"
 			},
 			"origin": {

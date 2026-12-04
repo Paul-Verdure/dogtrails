@@ -5,7 +5,7 @@ Nothing below is resolved in the data: every item is shown on the site as drafte
 until Paul sets `reviewed: true` in the manual table it comes from (or changes the entry).
 
 Tree: 164 Parker breeds, 194 leaves, 2 children at the root. Site: 161 breeds.
-Open: 0 site decisions (data/manual/decisions.json), 112 name mappings, 131 families, 0 places, 6 display names.
+Open: 0 site decisions (data/manual/decisions.json), 112 name mappings, 98 families, 0 places, 6 display names.
 
 Suggested batches: **1** (decisions, ~10 min) → **2a** (doubtful mappings) → **3** (origins) → **4a**
 (doubtful families) → **5** (photos) → **2b** and **4b** (bulk tables, tick quickly).
@@ -258,74 +258,9 @@ Their dogs form several separate subtrees: each fragment is its own leaf (`split
 ### 3.4 New places not yet reviewed (data/manual/origin-places.json)
 
 
-## 4a. Drafted families with doubts (data/manual/families.json) (33)
+## 4a. Drafted families with doubts (data/manual/families.json) (0)
 
-- [ ] `alaskan-malamute` → **ancient**: FCI 243, group 5 (Spitz and primitive types); Parker clade Asian Spitz. Asian Spitz clade, like the Akita and the Chow Chow (ancient).
-  - doubt: Sled dog of the spitz type: spitz would also fit.
-- [ ] `american-staffordshire-terrier` → **terrier**: FCI 286, group 3 (Terriers); Parker clade European Mastiff. FCI group 3 (bull-type terriers).
-  - doubt: Parker places it in the European Mastiff clade: mastiff would follow the DNA.
-- [ ] `anatolian-shepherd` → **mastiff**: FCI 331, group 2 (Pinscher and Schnauzer); Parker clade Mediterranean. Large flock guardian, FCI group 2 like the Saint Bernard (mastiff).
-  - doubt: Flock guardians could go to herding (they work with flocks), as Komondor and Kuvasz do in this draft.
-- [ ] `black-russian-terrier` → **mastiff**: FCI 327, group 2 (Pinscher and Schnauzer); Parker clade Drover. Guard dog of FCI group 2, Drover clade like the Rottweiler (mastiff).
-  - doubt: Called a terrier: terrier would follow the name.
-- [ ] `borzoi` → **sighthound**: FCI 193, group 10 (Sighthounds); Parker clade UK Rural.
-  - doubt: Parker places it in the UK Rural clade (with herders): the family follows the type, not the DNA.
-- [ ] `boston-terrier` → **companion**: FCI 140, group 9 (Companion and Toy Dogs); Parker clade European Mastiff. FCI group 9 (companion).
-  - doubt: Parker places it in the European Mastiff clade.
-- [ ] `bull-terrier` → **terrier**: FCI 11, group 3 (Terriers); Parker clade European Mastiff. FCI group 3 (bull-type terriers).
-  - doubt: Parker places it in the European Mastiff clade.
-- [ ] `chinook` → **spitz**: no FCI standard; Parker clade New World. Sled dog.
-  - doubt: Parker places it in the New World clade: herding (with the German Shepherd) would follow the DNA.
-- [ ] `cirneco-dell-etna` → **sighthound**: FCI 199, group 5 (Spitz and primitive types); Parker clade Mediterranean. Mediterranean hunting dog of the podenco type, FCI group 5 primitive; Mediterranean clade like the Saluki (sighthound).
-  - doubt: Hunts by scent and sight: hunting or ancient would also fit.
-- [ ] `dalmatian` → **hunting**: FCI 153, group 6 (Scent hounds and related breeds); Parker clade Pointer Setter. FCI group 6, Pointer Setter clade.
-  - doubt: Carriage dog: companion would follow today's use.
-- [ ] `dobermann` → **mastiff**: FCI 143, group 2 (Pinscher and Schnauzer); Parker clade Drover. Guard dog, Drover clade like the Rottweiler (mastiff).
-  - doubt: FCI files it with the pinschers, which this site puts with the terriers (Miniature Pinscher).
-- [ ] `eurasier` → **spitz**: FCI 291, group 5 (Spitz and primitive types); no Parker clade. Modern spitz (Wolfspitz × Chow Chow, 1960s), FCI group 5.
-  - doubt: No clade in Parker 2017.
-- [ ] `finnish-spitz` → **spitz**: FCI 49, group 5 (Spitz and primitive types); no Parker clade.
-  - doubt: No clade in Parker 2017: ancient would also fit.
-- [ ] `french-bulldog` → **companion**: FCI 101, group 9 (Companion and Toy Dogs); Parker clade European Mastiff. FCI group 9 (companion).
-  - doubt: Parker places it in the European Mastiff clade.
-- [ ] `giant-schnauzer` → **terrier**: FCI 181, group 2 (Pinscher and Schnauzer); Parker clade Drover. Schnauzer, like the Miniature Schnauzer (terrier).
-  - doubt: A large working dog in the Drover clade: mastiff would follow the DNA.
-- [ ] `greenland-dog` → **ancient**: FCI 274, group 5 (Spitz and primitive types); Parker clade Asian Spitz. Asian Spitz clade, like the Akita (ancient).
-  - doubt: Sled dog of the spitz type: spitz would also fit.
-- [ ] `komondor` → **herding**: FCI 53, group 1 (Sheepdogs and Cattledogs); Parker clade Mediterranean. FCI group 1 (sheepdogs), Hungarian like the Puli (herding).
-  - doubt: Flock guardian: mastiff would match the Anatolian Shepherd of this draft.
-- [ ] `kuvasz` → **herding**: FCI 54, group 1 (Sheepdogs and Cattledogs); Parker clade Mediterranean. FCI group 1 (sheepdogs).
-  - doubt: Flock guardian: mastiff would match the Anatolian Shepherd of this draft.
-- [ ] `mastino-abruzzese` → **mastiff**: no FCI standard; Parker clade Mediterranean. Large flock guardian.
-  - doubt: Flock guardians could go to herding.
-- [ ] `miniature-bull-terrier` → **terrier**: FCI 359, group 3 (Terriers); Parker clade European Mastiff. FCI group 3.
-  - doubt: Parker places it in the European Mastiff clade.
-- [ ] `newfoundland` → **mastiff**: FCI 50, group 2 (Pinscher and Schnauzer); Parker clade Retriever. FCI group 2 (molossoid).
-  - doubt: Parker places it in the Retriever clade: hunting would follow the DNA.
-- [ ] `portuguese-water-dog` → **hunting**: FCI 37, group 8 (Retrievers); Parker clade Poodle. Working water dog, FCI group 8.
-  - doubt: Poodle clade, and the Poodle is a companion here.
-- [ ] `pyrenean-mountain-dog` → **mastiff**: FCI 137, group 2 (Pinscher and Schnauzer); Parker clade Mediterranean. Large flock guardian, FCI group 2.
-  - doubt: Flock guardians could go to herding.
-- [ ] `rhodesian-ridgeback` → **hunting**: FCI 146, group 6 (Scent hounds and related breeds); Parker clade European Mastiff. FCI group 6 (scent hounds and related breeds).
-  - doubt: Parker places it in the European Mastiff clade.
-- [ ] `samoyed` → **ancient**: FCI 212, group 5 (Spitz and primitive types); no Parker clade. No clade in Parker 2017; northern spitz of an old lineage.
-  - doubt: Spitz would also fit.
-- [ ] `shar-pei` → **ancient**: FCI 309, group 2 (Pinscher and Schnauzer); Parker clade Asian Spitz. Asian Spitz clade, like the Chow Chow (ancient).
-  - doubt: FCI group 2 (molossoid): mastiff would follow the FCI.
-- [ ] `shiba-inu` → **ancient**: FCI 257, group 5 (Spitz and primitive types); Parker clade Asian Spitz. Asian Spitz clade, like the Akita (ancient).
-  - doubt: Spitz would also fit.
-- [ ] `siberian-husky` → **ancient**: FCI 270, group 5 (Spitz and primitive types); Parker clade Asian Spitz. Asian Spitz clade, like the Akita (ancient).
-  - doubt: Sled dog of the spitz type: spitz would also fit.
-- [ ] `staffordshire-bull-terrier` → **terrier**: FCI 76, group 3 (Terriers); Parker clade European Mastiff.
-  - doubt: Parker places it in the European Mastiff clade.
-- [ ] `tibetan-mastiff` → **mastiff**: FCI 230, group 2 (Pinscher and Schnauzer); Parker clade Asian Spitz. Large guardian, FCI group 2.
-  - doubt: Asian Spitz clade, like the Akita (ancient): ancient would follow the DNA.
-- [ ] `tibetan-terrier` → **companion**: FCI 209, group 9 (Companion and Toy Dogs); no Parker clade. Tibetan companion, FCI group 9.
-  - doubt: No clade in Parker 2017: ancient would also fit.
-- [ ] `xigou` → **ancient**: no FCI standard; Parker clade Asian Spitz. Asian Spitz clade, like the Akita (ancient).
-  - doubt: A sighthound by type: sighthound would follow the type.
-- [ ] `yorkshire-terrier` → **terrier**: FCI 86, group 3 (Terriers); Parker clade Terrier. FCI group 3 (toy terriers).
-  - doubt: Companion would follow today's use.
+Nothing.
 
 ## 5. Photos and display names (50)
 

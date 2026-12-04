@@ -22,7 +22,7 @@
 			"doubts": [
 				"Sled dog of the spitz type: spitz would also fit."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "american-eskimo-dog",
@@ -45,16 +45,16 @@
 			"doubts": [
 				"Parker places it in the European Mastiff clade: mastiff would follow the DNA."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anatolian-shepherd",
 			"family": "mastiff",
-			"basis": "Draft (Claude Code, 2026-11-09). FCI 331, group 2 (Pinscher and Schnauzer); Parker clade Mediterranean. Large flock guardian, FCI group 2 like the Saint Bernard (mastiff).",
+			"basis": "Draft (Claude Code, 2026-11-09). FCI 331, group 2 (Pinscher and Schnauzer); Parker clade Mediterranean. Large flock guardian, FCI group 2 like the Saint Bernard (mastiff). Flock guardians all go to mastiff (Paul, 2026-12-04).",
 			"doubts": [
 				"Flock guardians could go to herding (they work with flocks), as Komondor and Kuvasz do in this draft."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "australian-cattle-dog",
@@ -168,7 +168,7 @@
 			"doubts": [
 				"Called a terrier: terrier would follow the name."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bloodhound",
@@ -198,7 +198,7 @@
 			"doubts": [
 				"Parker places it in the UK Rural clade (with herders): the family follows the type, not the DNA."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "boston-terrier",
@@ -207,7 +207,7 @@
 			"doubts": [
 				"Parker places it in the European Mastiff clade."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bouvier-des-flandres",
@@ -237,7 +237,7 @@
 			"doubts": [
 				"Parker places it in the European Mastiff clade."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bulldog",
@@ -295,7 +295,7 @@
 			"doubts": [
 				"Parker places it in the New World clade: herding (with the German Shepherd) would follow the DNA."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "cirneco-dell-etna",
@@ -304,7 +304,7 @@
 			"doubts": [
 				"Hunts by scent and sight: hunting or ancient would also fit."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "coton-de-tulear",
@@ -334,7 +334,7 @@
 			"doubts": [
 				"Carriage dog: companion would follow today's use."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dobermann",
@@ -343,7 +343,7 @@
 			"doubts": [
 				"FCI files it with the pinschers, which this site puts with the terriers (Miniature Pinscher)."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dogue-de-bordeaux",
@@ -387,7 +387,7 @@
 			"doubts": [
 				"No clade in Parker 2017."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "field-spaniel",
@@ -403,7 +403,7 @@
 			"doubts": [
 				"No clade in Parker 2017: ancient would also fit."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "flat-coated-retriever",
@@ -419,7 +419,7 @@
 			"doubts": [
 				"Parker places it in the European Mastiff clade."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "german-wirehaired-pointer",
@@ -435,7 +435,7 @@
 			"doubts": [
 				"A large working dog in the Drover clade: mastiff would follow the DNA."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "glen-of-imaal-terrier",
@@ -472,7 +472,7 @@
 			"doubts": [
 				"Sled dog of the spitz type: spitz would also fit."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "greyhound",
@@ -553,21 +553,21 @@
 		},
 		{
 			"id": "komondor",
-			"family": "herding",
-			"basis": "Draft (Claude Code, 2026-11-09). FCI 53, group 1 (Sheepdogs and Cattledogs); Parker clade Mediterranean. FCI group 1 (sheepdogs), Hungarian like the Puli (herding).",
+			"family": "mastiff",
+			"basis": "Draft (Claude Code, 2026-11-09). FCI 53, group 1 (Sheepdogs and Cattledogs); Parker clade Mediterranean. FCI group 1 (sheepdogs), Hungarian like the Puli (herding). Changed from herding to mastiff: flock guardians all go to mastiff (Paul, 2026-12-04).",
 			"doubts": [
 				"Flock guardian: mastiff would match the Anatolian Shepherd of this draft."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kuvasz",
-			"family": "herding",
-			"basis": "Draft (Claude Code, 2026-11-09). FCI 54, group 1 (Sheepdogs and Cattledogs); Parker clade Mediterranean. FCI group 1 (sheepdogs).",
+			"family": "mastiff",
+			"basis": "Draft (Claude Code, 2026-11-09). FCI 54, group 1 (Sheepdogs and Cattledogs); Parker clade Mediterranean. FCI group 1 (sheepdogs). Changed from herding to mastiff: flock guardians all go to mastiff (Paul, 2026-12-04).",
 			"doubts": [
 				"Flock guardian: mastiff would match the Anatolian Shepherd of this draft."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "labrador-retriever",
@@ -614,11 +614,11 @@
 		{
 			"id": "mastino-abruzzese",
 			"family": "mastiff",
-			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade Mediterranean. Large flock guardian.",
+			"basis": "Draft (Claude Code, 2026-11-09). no FCI standard; Parker clade Mediterranean. Large flock guardian. Flock guardians all go to mastiff (Paul, 2026-12-04).",
 			"doubts": [
 				"Flock guardians could go to herding."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "miniature-bull-terrier",
@@ -627,7 +627,7 @@
 			"doubts": [
 				"Parker places it in the European Mastiff clade."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neapolitan-mastiff",
@@ -643,7 +643,7 @@
 			"doubts": [
 				"Parker places it in the Retriever clade: hunting would follow the DNA."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "norfolk-terrier",
@@ -736,7 +736,7 @@
 			"doubts": [
 				"Poodle clade, and the Poodle is a companion here."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pumi",
@@ -748,11 +748,11 @@
 		{
 			"id": "pyrenean-mountain-dog",
 			"family": "mastiff",
-			"basis": "Draft (Claude Code, 2026-11-09). FCI 137, group 2 (Pinscher and Schnauzer); Parker clade Mediterranean. Large flock guardian, FCI group 2.",
+			"basis": "Draft (Claude Code, 2026-11-09). FCI 137, group 2 (Pinscher and Schnauzer); Parker clade Mediterranean. Large flock guardian, FCI group 2. Flock guardians all go to mastiff (Paul, 2026-12-04).",
 			"doubts": [
 				"Flock guardians could go to herding."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "redbone-coonhound",
@@ -768,7 +768,7 @@
 			"doubts": [
 				"Parker places it in the European Mastiff clade."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rough-collie",
@@ -784,7 +784,7 @@
 			"doubts": [
 				"Spitz would also fit."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schipperke",
@@ -814,7 +814,7 @@
 			"doubts": [
 				"FCI group 2 (molossoid): mastiff would follow the FCI."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "shiba-inu",
@@ -823,7 +823,7 @@
 			"doubts": [
 				"Spitz would also fit."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "siberian-husky",
@@ -832,7 +832,7 @@
 			"doubts": [
 				"Sled dog of the spitz type: spitz would also fit."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sloughi",
@@ -862,7 +862,7 @@
 			"doubts": [
 				"Parker places it in the European Mastiff clade."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "standard-schnauzer",
@@ -885,7 +885,7 @@
 			"doubts": [
 				"Asian Spitz clade, like the Akita (ancient): ancient would follow the DNA."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tibetan-spaniel",
@@ -901,7 +901,7 @@
 			"doubts": [
 				"No clade in Parker 2017: ancient would also fit."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "toy-fox-terrier",
@@ -973,7 +973,7 @@
 			"doubts": [
 				"A sighthound by type: sighthound would follow the type."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "yorkshire-terrier",
@@ -982,7 +982,7 @@
 			"doubts": [
 				"Companion would follow today's use."
 			],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
