@@ -73,6 +73,7 @@ npm run data:credits   Commons API on breeds.json / photos.json -> images.json, 
 npm run data:review    -> data/reports/review.md (one review report for Paul, sorted by priority)
 npm run validate       Zod + cross-checks on generated JSON
 npm run maps           -> static/maps/{world,atlantic}-{night,day}.svg (Natural Earth via world-atlas)
+npm run og             -> static/og.png, the 1200×630 link-preview image (needs a local Chrome; rerun when breeds change)
 ```
 
 ## Deploy
@@ -81,6 +82,8 @@ npm run maps           -> static/maps/{world,atlantic}-{night,day}.svg (Natural 
   other branches = preview URLs). Build command `npm run build`, output `build`, Node from `.node-version`.
 - `static/_headers`: cache (hashed `_app/immutable` 1 year; `photos/`, `maps/` 1 week) and security headers.
   `build/404.html` is the adapter-static fallback; `/sitemap.xml` is prerendered (`src/lib/site.ts`: site URL).
+- Every page sets its head through `src/lib/PageMeta.svelte` (title, description, canonical, Open Graph,
+  Twitter card). Absolute URLs use `SITE_URL`; the one preview image is `static/og.png`.
 - Plausible is off unless the build sets `PLAUSIBLE_DOMAIN` (`src/hooks.server.ts`). No other tracking.
 
 ## Data notes

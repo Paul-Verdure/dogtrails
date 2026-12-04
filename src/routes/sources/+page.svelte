@@ -1,15 +1,16 @@
 <!-- Sources and credits, all generated from the data files at build time (see +page.server.ts). -->
 <script lang="ts">
+	import PageMeta from '$lib/PageMeta.svelte';
 	import { resolve } from '$app/paths';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
 </script>
 
-<svelte:head>
-	<title>Sources · Dogtrails</title>
-	<meta name="description" content="Every dataset behind Dogtrails, with its licence, version and access date, and the sources of each breed." />
-</svelte:head>
+<PageMeta
+	title="Sources · Dogtrails"
+	description="Every dataset behind Dogtrails, with its licence, version and access date, and the sources of each breed."
+/>
 
 <div class="page">
 	<header>

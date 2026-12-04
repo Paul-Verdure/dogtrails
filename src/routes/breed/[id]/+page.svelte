@@ -4,6 +4,7 @@
 	without a credited free file (images.json), no photo is shown.
 -->
 <script lang="ts">
+	import PageMeta from '$lib/PageMeta.svelte';
 	import { asset, resolve } from '$app/paths';
 	import { tree, breedByAbbrev, breeds, imageByBreed } from '$lib/data';
 	import { families } from '$lib/data/families';
@@ -58,15 +59,12 @@
 	const year = (y: number) => (y < 0 ? `${-y} BCE` : String(y));
 </script>
 
-<svelte:head>
-	<title>{breed.names.en} · Dogtrails</title>
-	<meta
-		name="description"
-		content="{breed.names.en}: {breed.origin ? `origin ${breed.origin.place.label}, ` : ''}{breed.parker.clade
-			? `${breed.parker.clade} clade`
-			: 'no clade'} (Parker et al. 2017). Every fact with its source."
-	/>
-</svelte:head>
+<PageMeta
+	title="{breed.names.en} · Dogtrails"
+	description="{breed.names.en}: {breed.origin ? `origin ${breed.origin.place.label}, ` : ''}{breed.parker.clade
+		? `${breed.parker.clade} clade`
+		: 'no clade'} (Parker et al. 2017). Every fact with its source."
+/>
 
 {#snippet ref(sourceId: string)}
 	{@const n = refOf(breed, sourceId)}

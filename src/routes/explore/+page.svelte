@@ -1,4 +1,5 @@
 <script lang="ts">
+	import PageMeta from '$lib/PageMeta.svelte';
 	import { breeds } from '$lib/data';
 	import { ExploreState, setExplore } from '$lib/state/explore.svelte';
 	import { syncWithUrl } from '$lib/state/url.svelte';
@@ -9,10 +10,10 @@
 	syncWithUrl(explore);
 </script>
 
-<svelte:head>
-	<title>Explore the tree · Dogtrails</title>
-	<meta name="description" content="A radial genetic tree of the {breeds.length} dog breeds of Parker et al. 2017, coloured by family." />
-</svelte:head>
+<PageMeta
+	title="Explore the tree · Dogtrails"
+	description="A radial genetic tree of the {breeds.length} dog breeds of Parker et al. 2017, coloured by family."
+/>
 
 <div class="page">
 	<header>

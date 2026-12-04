@@ -1,13 +1,14 @@
 <!-- Placeholder until the story (phase 4): title and the two ways in. -->
 <script lang="ts">
+	import PageMeta from '$lib/PageMeta.svelte';
 	import { resolve } from '$app/paths';
 	import { breeds } from '$lib/data';
 </script>
 
-<svelte:head>
-	<title>Dogtrails · Where dog breeds come from</title>
-	<meta name="description" content="An atlas of where dog breeds come from: a genetic tree, a map of origins and a timeline." />
-</svelte:head>
+<PageMeta
+	title="Dogtrails · Where dog breeds come from"
+	description="An atlas of where dog breeds come from: a genetic tree, a map of origins and a timeline."
+/>
 
 <div class="page">
 	<p class="eyebrow">An atlas of dog breeds</p>

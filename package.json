@@ -19,6 +19,7 @@
 		"data:merge": "node scripts/merge-fci.ts",
 		"validate": "node scripts/validate.ts",
 		"maps": "node scripts/make-maps.ts",
+		"og": "node scripts/make-og.ts",
 		"data:credits": "node scripts/fetch-credits.ts",
 		"data:review": "node scripts/report-review.ts"
 	},
