@@ -5,63 +5,63 @@ Nothing below is resolved in the data: every item is shown on the site as drafte
 until Paul sets `reviewed: true` in the manual table it comes from (or changes the entry).
 
 Tree: 164 Parker breeds, 194 leaves, 2 children at the root. Site: 161 breeds.
-Unreviewed: 131 name mappings, 131 families, 23 places, 6 display names.
+Open: 0 site decisions (data/manual/decisions.json), 131 name mappings, 131 families, 23 places, 6 display names.
 
 Suggested batches: **1** (decisions, ~10 min) → **2a** (doubtful mappings) → **3** (origins) → **4a**
 (doubtful families) → **5** (photos) → **2b** and **4b** (bulk tables, tick quickly).
 
-## 1. Decisions that shape the site (25)
+## 1. Decisions that shape the site (0)
 
 ### 1.1 Several Parker breeds attached to one FCI standard, kept as separate site breeds
 
 Paul's rule merges size varieties under one id (poodle, xoloitzcuintle). These are coat or type varieties, or AKC breeds the FCI files together: the draft keeps one site breed per Parker abbreviation. The alternative is one id with `variant`s, as POM → german-spitz.
 
-- [ ] FCI 97 GERMAN SPITZ: `german-spitz` (POM), `keeshond` (KEES)
-- [ ] FCI 15 BELGIAN SHEPHERD DOG: `belgian-groenendael` (BELS), `belgian-malinois` (BMAL), `belgian-tervuren` (TURV)
+- [x] *(Paul, 2026-12-04)* FCI 97 GERMAN SPITZ: `german-spitz` (POM), `keeshond` (KEES)
+- [x] *(Paul, 2026-12-04)* FCI 15 BELGIAN SHEPHERD DOG: `belgian-groenendael` (BELS), `belgian-malinois` (BMAL), `belgian-tervuren` (TURV)
 
 ### 1.2 Wild canids left out of the tree and the site
 
-- [ ] WOLF: Grey Wolf (Canis lupus): wild canid, outgroup of the Parker tree, not a breed
-- [ ] GDJK: Golden Jackal (Canis aureus): wild canid, outgroup of the Parker tree, not a breed
+- [x] *(Paul, 2026-12-04)* WOLF: Grey Wolf (Canis lupus): wild canid, outgroup of the Parker tree, not a breed
+- [x] *(Paul, 2026-12-04)* GDJK: Golden Jackal (Canis aureus): wild canid, outgroup of the Parker tree, not a breed
 
 ### 1.3 Breeds Parker places in no clade
 
 Shown as "no clade in Parker 2017" (cladeId null); the tree view gives them no clade arc.
 
-- [ ] BSJI Basenji → Basenji
-- [ ] EURA Eurasier → Eurasier
-- [ ] FINS Finish Spitz → Finnish Spitz
-- [ ] SAMO Samoyed → Samoyed
-- [ ] TIBT Tibetan Terrier → Tibetan Terrier
+- [x] *(Paul, 2026-12-04)* BSJI Basenji → Basenji
+- [x] *(Paul, 2026-12-04)* EURA Eurasier → Eurasier
+- [x] *(Paul, 2026-12-04)* FINS Finish Spitz → Finnish Spitz
+- [x] *(Paul, 2026-12-04)* SAMO Samoyed → Samoyed
+- [x] *(Paul, 2026-12-04)* TIBT Tibetan Terrier → Tibetan Terrier
 
 ### 1.4 Breeds without an origin
 
 No FCI standard and no Wikidata P495: the origin stays empty rather than guessed (the page says "Not yet sourced").
 
-- [ ] `cane-paratore` (CPAT): Italian herding dog type, not in the FCI nomenclature.
-- [ ] `levriero-meridionale` (LVMD): Southern Italian sighthound type, not in the FCI nomenclature.
-- [ ] `xigou` (XIGO): Chinese sighthound, not in the FCI nomenclature.
+- [x] *(Paul, 2026-12-04)* `cane-paratore` (CPAT): Italian herding dog type, not in the FCI nomenclature.
+- [x] *(Paul, 2026-12-04)* `levriero-meridionale` (LVMD): Southern Italian sighthound type, not in the FCI nomenclature.
+- [x] *(Paul, 2026-12-04)* `xigou` (XIGO): Chinese sighthound, not in the FCI nomenclature.
 
 ### 1.5 Breeds split across subtrees
 
 Their dogs form several separate subtrees: each fragment is its own leaf (`split: {part, of}`), never merged. Sister groups in the full tree are printed by `npm run data:tree`.
 
-| Parker | breed | dogs | fragments (tree / full) | clade |
-| --- | --- | --- | --- | --- |
-| AHRT | American Hairless Terrier | 10 | 3 / 3 | American Terrier |
-| CANE | Cane Corso | 9 | 4 / 4 | European Mastiff |
-| CPAT | Cane Paratore | 2 | 2 / 2 | New World |
-| INCA | Peruvian Hairless Dog | 10 | 3 / 3 | New World * |
-| JACK | Jack Russell Terrier | 10 | 4 / 4 | Terrier |
-| MBLT | Miniature Bull Terrier | 10 | 4 / 4 | European Mastiff |
-| MPOO | Poodle | 10 | 3 / 3 | Poodle |
-| TPOO | Poodle | 10 | 4 / 4 | Poodle |
-| RATT | Rat Terrier | 2 | 2 / 2 | American Terrier |
-| REDB | Redbone Coonhound | 2 | 2 / 2 | Scent Hound |
-| SALU | Saluki | 19 | 4 / 4 | Mediterranean |
-| SLOU | Sloughi | 5 | 3 / 3 | Mediterranean |
-| TURV | Tervuren | 10 | 2 / 2 | Continental Herder |
-| MXOL | Xoloitzcuintle | 5 | 4 / 4 | New World * |
+| | Parker | breed | dogs | fragments (tree / full) | clade |
+| --- | --- | --- | --- | --- | --- |
+| decided | AHRT | American Hairless Terrier | 10 | 3 / 3 | American Terrier |
+| decided | CANE | Cane Corso | 9 | 4 / 4 | European Mastiff |
+| decided | CPAT | Cane Paratore | 2 | 2 / 2 | New World |
+| decided | INCA | Peruvian Hairless Dog | 10 | 3 / 3 | New World * |
+| decided | JACK | Jack Russell Terrier | 10 | 4 / 4 | Terrier |
+| decided | MBLT | Miniature Bull Terrier | 10 | 4 / 4 | European Mastiff |
+| decided | MPOO | Poodle | 10 | 3 / 3 | Poodle |
+| decided | TPOO | Poodle | 10 | 4 / 4 | Poodle |
+| decided | RATT | Rat Terrier | 2 | 2 / 2 | American Terrier |
+| decided | REDB | Redbone Coonhound | 2 | 2 / 2 | Scent Hound |
+| decided | SALU | Saluki | 19 | 4 / 4 | Mediterranean |
+| decided | SLOU | Sloughi | 5 | 3 / 3 | Mediterranean |
+| decided | TURV | Tervuren | 10 | 2 / 2 | Continental Herder |
+| decided | MXOL | Xoloitzcuintle | 5 | 4 / 4 | New World * |
 
 ## 2a. Name mappings with doubts or alternatives (29)
 

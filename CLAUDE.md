@@ -100,6 +100,9 @@ npm run maps           -> static/maps/{world,atlantic}-{night,day}.svg (Natural 
   by `fetch-credits` over Wikidata P18. Thumbnails are self-hosted in `static/photos/` (no request to Wikimedia).
 - `data/manual/families.json` (2026-11-09): drafted family per breed outside the 30-breed table of
   `docs/DESIGN.md` §2, which stays the source for those 30. Wild canids (WOLF, GDJK) are not breeds.
+- `data/manual/decisions.json` (Paul, 2026-12-04): decisions on section 1 of `review.md` (shared FCI standards
+  kept as separate breeds, wild canids excluded, no-clade and no-origin breeds shown as such, split breeds
+  kept as fragments). A new case stays open in the report until Paul adds its key.
 - Parker 2017 is CC BY 4.0 (Crossref, version of record); recorded in the `source` block of tree.json.
 - `*` after a clade in supplement 1 = in that clade with < 50 % bootstrap: kept as `cladeLowSupport`.
 

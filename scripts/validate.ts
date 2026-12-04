@@ -37,6 +37,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { isLeaf, treeFileSchema, type TreeLeaf, type TreeNode } from '../src/lib/data/schemas/tree.ts';
 import { breedNamesFileSchema } from '../src/lib/data/schemas/breed-names.ts';
 import { breedsFileSchema } from '../src/lib/data/schemas/breeds.ts';
+import { decisionsFileSchema } from '../src/lib/data/schemas/decisions.ts';
 import { displayNamesFileSchema } from '../src/lib/data/schemas/display-names.ts';
 import { originPlacesFileSchema } from '../src/lib/data/schemas/places.ts';
 import { photosFileSchema } from '../src/lib/data/schemas/photos.ts';
@@ -175,6 +176,13 @@ if (!namesParsed.success) {
 const prefixes = JSON.parse(readFileSync(PREFIXES, 'utf8')) as { aliases: { reviewed: boolean }[] };
 const unreviewedPrefixes = prefixes.aliases.filter((a) => !a.reviewed).length;
 if (unreviewedPrefixes) warnings.push(`${PREFIXES}: ${unreviewedPrefixes}/${prefixes.aliases.length} aliases not reviewed`);
+
+// ---------------------------------------------------------------- decisions.json
+{
+	const DECISIONS = 'data/manual/decisions.json';
+	const parsed = decisionsFileSchema.safeParse(JSON.parse(readFileSync(DECISIONS, 'utf8')));
+	if (!parsed.success) errors.push(...parsed.error.issues.map((i) => `${DECISIONS}: ${i.path.join('.')}: ${i.message}`));
+}
 
 // ---------------------------------------------------------------- display-names.json
 {
