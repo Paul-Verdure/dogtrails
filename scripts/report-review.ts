@@ -111,7 +111,8 @@ const keys1 = [
 	...split.map((b) => `split:${b.abbrev}`)
 ];
 const open1 = keys1.filter((k) => !decided.has(k)).length;
-const stale = [...decided.keys()].filter((k) => !keys1.includes(k));
+const keys3 = [...regions.map((b) => `region:${b.id}`), ...noFci.map((b) => `p495-origin:${b.id}`)];
+const stale = [...decided.keys()].filter((k) => !keys1.includes(k) && !keys3.includes(k));
 if (stale.length) console.warn(`data/manual/decisions.json: keys that match no current case: ${stale.join(', ')}`);
 
 const out = `# Review for Paul: the 161 breeds of Parker et al. 2017
@@ -158,24 +159,24 @@ ${section('1. Decisions that shape the site', open1, [
 	...split.map((b) => `| ${decided.has(`split:${b.abbrev}`) ? 'decided' : 'open'} | ${b.abbrev} | ${nameOf(names.find((e) => e.abbrev === b.abbrev)!.id)} | ${b.dogs} | ${b.fragments.tree} / ${b.fragments.full} | ${b.clade ?? '—'}${b.cladeLowSupport ? ' *' : ''} |`)
 ].join('\n'))}
 ${section('2a. Name mappings with doubts or alternatives', doubtful.filter((e) => !e.reviewed).length, doubtful.map(nameBlock).join('\n'))}
-${section('3. Origins', regions.length + noFci.length + disagreements.length + placeRows.length, [
+${section('3. Origins', regions.filter((b) => !decided.has(`region:${b.id}`)).length + noFci.filter((b) => !decided.has(`p495-origin:${b.id}`)).length + placeRows.length, [
 	'### 3.1 FCI regions and two-country origins (kept as regions)',
 	'',
-	...regions.map((b) => `- [ ] \`${b.id}\`: ${b.origin!.place.label}`),
+	...regions.map((b) => `- ${box(`region:${b.id}`)} \`${b.id}\`: ${b.origin!.place.label}`),
 	'',
 	'### 3.2 Breeds without an FCI number (origin from Wikidata P495)',
 	'',
-	...noFci.map((b) => `- [ ] \`${b.id}\`: ${b.origin ? b.origin.place.label : 'no origin'} · ${b.fci.number === null ? b.fci.reason : ''}`),
+	...noFci.map((b) => `- ${box(`p495-origin:${b.id}`)} \`${b.id}\`: ${b.origin ? b.origin.place.label : 'no origin'} · ${b.fci.number === null ? b.fci.reason : ''}`),
 	'',
-	'### 3.3 Wikidata P495 differs from the FCI country (cross-check only, origin stays FCI)',
+	'### 3.3 Wikidata P495 differs from the FCI country (for information: the origin stays FCI, Paul 2026-11-04)',
 	'',
 	'| breed | FCI origin | Wikidata P495 |',
 	'| --- | --- | --- |',
 	...disagreements,
 	'',
-	'### 3.4 New places (data/manual/origin-places.json)',
+	'### 3.4 New places not yet reviewed (data/manual/origin-places.json)',
 	'',
-	...placeRows.map((p) => `- [ ] ${p.fciCountry ?? '(P495 only)'} → ${p.label} (${p.kind}${p.iso ? `, ${p.iso}` : ''}, point ${p.wikidata})${p.doubts.length ? `\n  - doubt: ${p.doubts.join(' ')}` : ''}`)
+	...placeRows.map((p) => `- ${p.reviewed ? '[x]' : '[ ]'} ${p.fciCountry ?? '(P495 only)'} → ${p.label} (${p.kind}${p.iso ? `, ${p.iso}` : ''}, point ${p.wikidata})${p.doubts.length ? `\n  - doubt: ${p.doubts.join(' ')}` : ''}`)
 ].join('\n'))}
 ${section('4a. Drafted families with doubts (data/manual/families.json)', famDoubt.length, famDoubt.map((f) => `- [ ] \`${f.id}\` → **${f.family}**: ${famShort(f.basis)}\n  - doubt: ${f.doubts.join(' ')}`).join('\n'))}
 ${section('5. Photos and display names', noPhoto.length + oddAuthor.length + unreviewedDisplay.length, [

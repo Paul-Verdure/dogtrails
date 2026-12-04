@@ -5,7 +5,7 @@ Nothing below is resolved in the data: every item is shown on the site as drafte
 until Paul sets `reviewed: true` in the manual table it comes from (or changes the entry).
 
 Tree: 164 Parker breeds, 194 leaves, 2 children at the root. Site: 161 breeds.
-Open: 0 site decisions (data/manual/decisions.json), 112 name mappings, 131 families, 23 places, 6 display names.
+Open: 0 site decisions (data/manual/decisions.json), 112 name mappings, 131 families, 0 places, 6 display names.
 
 Suggested batches: **1** (decisions, ~10 min) → **2a** (doubtful mappings) → **3** (origins) → **4a**
 (doubtful families) → **5** (photos) → **2b** and **4b** (bulk tables, tick quickly).
@@ -160,33 +160,33 @@ Their dogs form several separate subtrees: each fragment is its own leaf (`split
   - doubt: The 3 dogs carry the leaf prefix KMUN (data/manual/parker-leaf-prefixes.json): K could stand for Kleiner (Small) Münsterländer, FCI 102, absent from supplement 1.
   - alternative: FCI 102 KLEINER MÜNSTERLÄNDER · Q38036: Small Münsterländer (Kleiner Münsterländer)
 
-## 3. Origins (105)
+## 3. Origins (0)
 
 ### 3.1 FCI regions and two-country origins (kept as regions)
 
-- [ ] `basenji`: Central Africa
-- [ ] `bichon-frise`: Belgium and France
-- [ ] `bouvier-des-flandres`: Belgium and France
-- [ ] `maltese`: Central Mediterranean
-- [ ] `papillon`: Belgium and France
-- [ ] `saluki`: Middle East
-- [ ] `samoyed`: Northern Russia and Siberia
+- [x] *(Paul, 2026-12-04)* `basenji`: Central Africa
+- [x] *(Paul, 2026-12-04)* `bichon-frise`: Belgium and France
+- [x] *(Paul, 2026-12-04)* `bouvier-des-flandres`: Belgium and France
+- [x] *(Paul, 2026-12-04)* `maltese`: Central Mediterranean
+- [x] *(Paul, 2026-12-04)* `papillon`: Belgium and France
+- [x] *(Paul, 2026-12-04)* `saluki`: Middle East
+- [x] *(Paul, 2026-12-04)* `samoyed`: Northern Russia and Siberia
 
 ### 3.2 Breeds without an FCI number (origin from Wikidata P495)
 
-- [ ] `american-eskimo-dog`: United States · Not in the FCI nomenclature: AKC breed of the United States.
-- [ ] `american-hairless-terrier`: United States · Not in the FCI nomenclature: AKC breed of the United States.
-- [ ] `boerboel`: South Africa · Not in the FCI nomenclature: South African mastiff breed.
-- [ ] `cane-paratore`: no origin · Italian herding dog type, not in the FCI nomenclature.
-- [ ] `chinook`: United States · Not in the FCI nomenclature: AKC sled-dog breed of the United States.
-- [ ] `levriero-meridionale`: no origin · Southern Italian sighthound type, not in the FCI nomenclature.
-- [ ] `mastino-abruzzese`: Italy · Abruzzese flock-guardian type, not recognised by the FCI apart from 201.
-- [ ] `rat-terrier`: United States · No FCI breed of that name or close to it in the FCI nomenclature (fci-breeds export, commit 88aaca5).
-- [ ] `redbone-coonhound`: United States · Not in the FCI nomenclature: AKC coonhound of the United States.
-- [ ] `toy-fox-terrier`: United States · Not in the FCI nomenclature: AKC breed of the United States.
-- [ ] `xigou`: no origin · Chinese sighthound, not in the FCI nomenclature.
+- [x] *(Paul, 2026-12-04)* `american-eskimo-dog`: United States · Not in the FCI nomenclature: AKC breed of the United States.
+- [x] *(Paul, 2026-12-04)* `american-hairless-terrier`: United States · Not in the FCI nomenclature: AKC breed of the United States.
+- [x] *(Paul, 2026-12-04)* `boerboel`: South Africa · Not in the FCI nomenclature: South African mastiff breed.
+- [x] *(Paul, 2026-12-04)* `cane-paratore`: no origin · Italian herding dog type, not in the FCI nomenclature.
+- [x] *(Paul, 2026-12-04)* `chinook`: United States · Not in the FCI nomenclature: AKC sled-dog breed of the United States.
+- [x] *(Paul, 2026-12-04)* `levriero-meridionale`: no origin · Southern Italian sighthound type, not in the FCI nomenclature.
+- [x] *(Paul, 2026-12-04)* `mastino-abruzzese`: Italy · Abruzzese flock-guardian type, not recognised by the FCI apart from 201.
+- [x] *(Paul, 2026-12-04)* `rat-terrier`: United States · No FCI breed of that name or close to it in the FCI nomenclature (fci-breeds export, commit 88aaca5).
+- [x] *(Paul, 2026-12-04)* `redbone-coonhound`: United States · Not in the FCI nomenclature: AKC coonhound of the United States.
+- [x] *(Paul, 2026-12-04)* `toy-fox-terrier`: United States · Not in the FCI nomenclature: AKC breed of the United States.
+- [x] *(Paul, 2026-12-04)* `xigou`: no origin · Chinese sighthound, not in the FCI nomenclature.
 
-### 3.3 Wikidata P495 differs from the FCI country (cross-check only, origin stays FCI)
+### 3.3 Wikidata P495 differs from the FCI country (for information: the origin stays FCI, Paul 2026-11-04)
 
 | breed | FCI origin | Wikidata P495 |
 | --- | --- | --- |
@@ -255,35 +255,8 @@ Their dogs form several separate subtrees: each fragment is its own leaf (`split
 | wire-fox-terrier | Great Britain | England (no ISO) |
 | yorkshire-terrier | Great Britain | England (no ISO) |
 
-### 3.4 New places (data/manual/origin-places.json)
+### 3.4 New places not yet reviewed (data/manual/origin-places.json)
 
-- [ ] AFGHANISTAN → Afghanistan (country, AF, point Q889)
-- [ ] TURKEY → Turkey (country, TR, point Q43)
-- [ ] AUSTRALIA → Australia (country, AU, point Q408)
-- [ ] MALI → Mali (country, ML, point Q912)
-- [ ] RUSSIAN FEDERATION → Russia (country, RU, point Q159)
-- [ ] ITALY → Italy (country, IT, point Q38)
-- [ ] MADAGASCAR → Madagascar (country, MG, point Q1019)
-- [ ] CROATIA → Croatia (country, HR, point Q224)
-- [ ] FINLAND → Finland (country, FI, point Q33)
-- [ ] CUBA → Cuba (country, CU, point Q241)
-- [ ] SPAIN → Spain (country, ES, point Q29)
-- [ ] PERU → Peru (country, PE, point Q419)
-- [ ] NORWAY → Norway (country, NO, point Q20)
-- [ ] MALTA → Malta (country, MT, point Q233)
-- [ ] PORTUGAL → Portugal (country, PT, point Q45)
-- [ ] SOUTH AFRICA → South Africa (country, ZA, point Q258)
-- [ ] MOROCCO → Morocco (country, MA, point Q1028)
-- [ ] SWEDEN → Sweden (country, SE, point Q34)
-- [ ] GREENLAND → Greenland (country, GL, point Q223)
-  - doubt: Greenland is an autonomous territory of the Kingdom of Denmark with its own ISO code (GL): shown as a country, as the FCI writes it.
-- [ ] BELGIUM, FRANCE → Belgium and France (region, point Q31)
-  - doubt: Two countries for one breed (Bichon Frise, Bouvier des Flandres, Papillon), drawn at the Belgium point: alternatives are one star per country, or a point on the border.
-- [ ] CENTRAL AFRICA → Central Africa (region, point Q27433)
-- [ ] CENTRAL MEDITERRANEAN BASIN → Central Mediterranean (region, point Q72499)
-  - doubt: The Mediterranean Basin point may sit far from the central Mediterranean (Malta, Sicily) the FCI means.
-- [ ] NORTHERN RUSSIA, SIBERIA → Northern Russia and Siberia (region, point Q5428)
-  - doubt: The FCI wording names two areas; only Siberia gives the point.
 
 ## 4a. Drafted families with doubts (data/manual/families.json) (33)
 

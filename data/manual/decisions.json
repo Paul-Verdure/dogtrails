@@ -1,10 +1,105 @@
 {
 	"_about": "Paul's decisions on section 1 of data/reports/review.md (decisions that shape the site). Written by Claude Code from Paul's answers; only Paul adds keys. A case whose key is absent stays open in the report.",
 	"decisions": [
-		{ "topic": "shared-fci", "decision": "Keep one site breed per Parker breed when the FCI files several under one standard; the page names the shared FCI standard.", "keys": ["shared-fci:97", "shared-fci:15"], "by": "Paul", "date": "2026-12-04" },
-		{ "topic": "excluded", "decision": "Wild canids (outgroup of the Parker tree) are not breeds: no star, no page. They may return in the story (phase 4).", "keys": ["excluded:WOLF", "excluded:GDJK"], "by": "Paul", "date": "2026-12-04" },
-		{ "topic": "no-clade", "decision": "Shown as \"no clade in Parker 2017\", with no clade arc.", "keys": ["no-clade:BSJI", "no-clade:EURA", "no-clade:FINS", "no-clade:SAMO", "no-clade:TIBT"], "by": "Paul", "date": "2026-12-04" },
-		{ "topic": "no-origin", "decision": "No FCI standard and no Wikidata P495: the origin stays empty (\"Not yet sourced\"), no star on the map.", "keys": ["no-origin:cane-paratore", "no-origin:levriero-meridionale", "no-origin:xigou"], "by": "Paul", "date": "2026-12-04" },
-		{ "topic": "split", "decision": "Each fragment stays its own leaf (\"part n of N\"), never merged.", "keys": ["split:AHRT", "split:CANE", "split:CPAT", "split:INCA", "split:JACK", "split:MBLT", "split:MPOO", "split:TPOO", "split:RATT", "split:REDB", "split:SALU", "split:SLOU", "split:TURV", "split:MXOL"], "by": "Paul", "date": "2026-12-04" }
+		{
+			"topic": "shared-fci",
+			"decision": "Keep one site breed per Parker breed when the FCI files several under one standard; the page names the shared FCI standard.",
+			"keys": [
+				"shared-fci:97",
+				"shared-fci:15"
+			],
+			"by": "Paul",
+			"date": "2026-12-04"
+		},
+		{
+			"topic": "excluded",
+			"decision": "Wild canids (outgroup of the Parker tree) are not breeds: no star, no page. They may return in the story (phase 4).",
+			"keys": [
+				"excluded:WOLF",
+				"excluded:GDJK"
+			],
+			"by": "Paul",
+			"date": "2026-12-04"
+		},
+		{
+			"topic": "no-clade",
+			"decision": "Shown as \"no clade in Parker 2017\", with no clade arc.",
+			"keys": [
+				"no-clade:BSJI",
+				"no-clade:EURA",
+				"no-clade:FINS",
+				"no-clade:SAMO",
+				"no-clade:TIBT"
+			],
+			"by": "Paul",
+			"date": "2026-12-04"
+		},
+		{
+			"topic": "no-origin",
+			"decision": "No FCI standard and no Wikidata P495: the origin stays empty (\"Not yet sourced\"), no star on the map.",
+			"keys": [
+				"no-origin:cane-paratore",
+				"no-origin:levriero-meridionale",
+				"no-origin:xigou"
+			],
+			"by": "Paul",
+			"date": "2026-12-04"
+		},
+		{
+			"topic": "split",
+			"decision": "Each fragment stays its own leaf (\"part n of N\"), never merged.",
+			"keys": [
+				"split:AHRT",
+				"split:CANE",
+				"split:CPAT",
+				"split:INCA",
+				"split:JACK",
+				"split:MBLT",
+				"split:MPOO",
+				"split:TPOO",
+				"split:RATT",
+				"split:REDB",
+				"split:SALU",
+				"split:SLOU",
+				"split:TURV",
+				"split:MXOL"
+			],
+			"by": "Paul",
+			"date": "2026-12-04"
+		},
+		{
+			"topic": "region",
+			"decision": "FCI regions and two-country origins stay regions, drawn at the point of their Wikidata item (Belgium and France at the Belgium point; Northern Russia and Siberia at the Siberia point).",
+			"keys": [
+				"region:basenji",
+				"region:bichon-frise",
+				"region:bouvier-des-flandres",
+				"region:maltese",
+				"region:papillon",
+				"region:saluki",
+				"region:samoyed"
+			],
+			"by": "Paul",
+			"date": "2026-12-04"
+		},
+		{
+			"topic": "p495-origin",
+			"decision": "Breeds without an FCI number take their origin from Wikidata P495; with no P495 the origin stays empty.",
+			"keys": [
+				"p495-origin:american-eskimo-dog",
+				"p495-origin:american-hairless-terrier",
+				"p495-origin:boerboel",
+				"p495-origin:cane-paratore",
+				"p495-origin:chinook",
+				"p495-origin:levriero-meridionale",
+				"p495-origin:mastino-abruzzese",
+				"p495-origin:rat-terrier",
+				"p495-origin:redbone-coonhound",
+				"p495-origin:toy-fox-terrier",
+				"p495-origin:xigou"
+			],
+			"by": "Paul",
+			"date": "2026-12-04"
+		}
 	]
 }

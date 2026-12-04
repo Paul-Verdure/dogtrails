@@ -167,7 +167,7 @@
 			"wikidata": "Q889",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "TURKEY",
@@ -177,7 +177,7 @@
 			"wikidata": "Q43",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "AUSTRALIA",
@@ -187,7 +187,7 @@
 			"wikidata": "Q408",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "MALI",
@@ -197,7 +197,7 @@
 			"wikidata": "Q912",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "RUSSIAN FEDERATION",
@@ -207,7 +207,7 @@
 			"wikidata": "Q159",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "ITALY",
@@ -217,7 +217,7 @@
 			"wikidata": "Q38",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "MADAGASCAR",
@@ -227,7 +227,7 @@
 			"wikidata": "Q1019",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "CROATIA",
@@ -237,7 +237,7 @@
 			"wikidata": "Q224",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "FINLAND",
@@ -247,7 +247,7 @@
 			"wikidata": "Q33",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "CUBA",
@@ -257,7 +257,7 @@
 			"wikidata": "Q241",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "SPAIN",
@@ -267,7 +267,7 @@
 			"wikidata": "Q29",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "PERU",
@@ -277,7 +277,7 @@
 			"wikidata": "Q419",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "NORWAY",
@@ -287,7 +287,7 @@
 			"wikidata": "Q20",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "MALTA",
@@ -297,7 +297,7 @@
 			"wikidata": "Q233",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "PORTUGAL",
@@ -307,7 +307,7 @@
 			"wikidata": "Q45",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "SOUTH AFRICA",
@@ -317,7 +317,7 @@
 			"wikidata": "Q258",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "MOROCCO",
@@ -327,7 +327,7 @@
 			"wikidata": "Q1028",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "SWEDEN",
@@ -337,7 +337,7 @@
 			"wikidata": "Q34",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI country name; Wikidata item found by label, P625 gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "GREENLAND",
@@ -349,7 +349,7 @@
 			"doubts": [
 				"Greenland is an autonomous territory of the Kingdom of Denmark with its own ISO code (GL): shown as a country, as the FCI writes it."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "BELGIUM, FRANCE",
@@ -357,11 +357,11 @@
 			"kind": "region",
 			"iso": null,
 			"wikidata": "Q31",
-			"basis": "Draft (Claude Code, 2026-11-09). The FCI names two countries: kept as a two-country region with no ISO code. Wikidata Q2052849 (Belgium–France border) has two P625 points, so the point is the P625 of Q31 Belgium, the first country the FCI names.",
+			"basis": "Draft (Claude Code, 2026-11-09). The FCI names two countries: kept as a two-country region with no ISO code. Wikidata Q2052849 (Belgium–France border) has two P625 points, so the point is the P625 of Q31 Belgium, the first country the FCI names. Belgium point kept (Paul, 2026-12-04).",
 			"doubts": [
 				"Two countries for one breed (Bichon Frise, Bouvier des Flandres, Papillon), drawn at the Belgium point: alternatives are one star per country, or a point on the border."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "CENTRAL AFRICA",
@@ -371,7 +371,7 @@
 			"wikidata": "Q27433",
 			"basis": "Draft (Claude Code, 2026-11-09). FCI region kept as a region (Paul, 2026-11-04 rule for Middle East); P625 of Q27433 Central Africa gives the point.",
 			"doubts": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "CENTRAL MEDITERRANEAN BASIN",
@@ -383,7 +383,7 @@
 			"doubts": [
 				"The Mediterranean Basin point may sit far from the central Mediterranean (Malta, Sicily) the FCI means."
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"fciCountry": "NORTHERN RUSSIA, SIBERIA",
@@ -391,11 +391,11 @@
 			"kind": "region",
 			"iso": null,
 			"wikidata": "Q5428",
-			"basis": "Draft (Claude Code, 2026-11-09). FCI region kept as a region; point from Q5428 Siberia (P625).",
+			"basis": "Draft (Claude Code, 2026-11-09). FCI region kept as a region; point from Q5428 Siberia (P625). Siberia point kept as the FCI wording (Paul, 2026-12-04).",
 			"doubts": [
 				"The FCI wording names two areas; only Siberia gives the point."
 			],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
