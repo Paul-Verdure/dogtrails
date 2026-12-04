@@ -71,7 +71,7 @@ const doubtful = names.filter((e) => e.doubts.length || e.alternatives.length).s
 const plain = unreviewedNames.filter((e) => !e.doubts.length && !e.alternatives.length);
 const nameBlock = (e: BreedNameEntry) =>
 	[
-		`- [ ] **${e.abbrev}** "${e.parkerName}" → \`${e.id}\`${e.variant ? ` (${e.variant})` : ''} · ${fciLabel(e.fci.number)} · ${e.wikidata}${e.reviewed ? ' · *reviewed*' : ''}`,
+		`- ${e.reviewed ? '[x]' : '[ ]'} **${e.abbrev}** "${e.parkerName}" → \`${e.id}\`${e.variant ? ` (${e.variant})` : ''} · ${fciLabel(e.fci.number)} · ${e.wikidata}${e.reviewed ? ' · *reviewed*' : ''}`,
 		...e.doubts.map((d) => `  - doubt: ${d}`),
 		...e.alternatives.map((a) => `  - alternative: ${[a.fci ? fciLabel(a.fci) : null, a.wikidata].filter(Boolean).join(' · ')}: ${a.note}`),
 		...(e.fci.number === null ? [`  - no FCI: ${e.fci.reason}`] : [])
@@ -157,7 +157,7 @@ ${section('1. Decisions that shape the site', open1, [
 	'| --- | --- | --- | --- | --- | --- |',
 	...split.map((b) => `| ${decided.has(`split:${b.abbrev}`) ? 'decided' : 'open'} | ${b.abbrev} | ${nameOf(names.find((e) => e.abbrev === b.abbrev)!.id)} | ${b.dogs} | ${b.fragments.tree} / ${b.fragments.full} | ${b.clade ?? '—'}${b.cladeLowSupport ? ' *' : ''} |`)
 ].join('\n'))}
-${section('2a. Name mappings with doubts or alternatives', doubtful.length, doubtful.map(nameBlock).join('\n'))}
+${section('2a. Name mappings with doubts or alternatives', doubtful.filter((e) => !e.reviewed).length, doubtful.map(nameBlock).join('\n'))}
 ${section('3. Origins', regions.length + noFci.length + disagreements.length + placeRows.length, [
 	'### 3.1 FCI regions and two-country origins (kept as regions)',
 	'',

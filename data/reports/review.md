@@ -5,7 +5,7 @@ Nothing below is resolved in the data: every item is shown on the site as drafte
 until Paul sets `reviewed: true` in the manual table it comes from (or changes the entry).
 
 Tree: 164 Parker breeds, 194 leaves, 2 children at the root. Site: 161 breeds.
-Open: 0 site decisions (data/manual/decisions.json), 131 name mappings, 131 families, 23 places, 6 display names.
+Open: 0 site decisions (data/manual/decisions.json), 112 name mappings, 131 families, 23 places, 6 display names.
 
 Suggested batches: **1** (decisions, ~10 min) → **2a** (doubtful mappings) → **3** (origins) → **4a**
 (doubtful families) → **5** (photos) → **2b** and **4b** (bulk tables, tick quickly).
@@ -63,102 +63,102 @@ Their dogs form several separate subtrees: each fragment is its own leaf (`split
 | decided | TURV | Tervuren | 10 | 2 / 2 | Continental Herder |
 | decided | MXOL | Xoloitzcuintle | 5 | 4 / 4 | New World * |
 
-## 2a. Name mappings with doubts or alternatives (29)
+## 2a. Name mappings with doubts or alternatives (0)
 
-- [ ] **AESK** "American Eskimo Dog" → `american-eskimo-dog` · no FCI · Q37699
-  - doubt: Descends from German Spitz dogs brought to the United States; the nearest FCI standard is 97 German Spitz.
-  - alternative: FCI 97 GERMAN SPITZ · Q38655: German Spitz, nearest FCI standard
-  - no FCI: Not in the FCI nomenclature: AKC breed of the United States.
-- [ ] **ANAT** "Anatolian Shepherd" → `anatolian-shepherd` · FCI 331 KANGAL SHEPHERD DOG · Q37541
-  - doubt: FCI 331 is named KANGAL SHEPHERD DOG (the FCI renamed the Anatolian Shepherd Dog); Wikidata keeps a separate item Q38508 "Kangal Shepherd Dog". Some clubs treat Kangal and Anatolian Shepherd as two breeds.
-  - alternative: Q38508: Kangal Shepherd Dog, separate Wikidata item
-- [ ] **BELS** "Belgian Sheepdog" → `belgian-groenendael` · FCI 15 BELGIAN SHEPHERD DOG · Q38399
-  - doubt: AKC "Belgian Sheepdog" is the Groenendael variety of FCI 15 Belgian Shepherd Dog.
-  - doubt: FCI 15 covers four varieties (Groenendael, Tervueren, Malinois, Laekenois). Kept as one site breed per Parker abbreviation (BELS, BMAL, TURV); the POM -> german-spitz precedent would instead merge them under one id with variants.
-  - alternative: FCI 15 BELGIAN SHEPHERD DOG · Q37624: Belgian Shepherd, the whole FCI breed
-- [ ] **BICH** "Bichon Frise" → `bichon-frise` · FCI 215 BICHON FRISE · Q37600
-  - doubt: Wikidata Q37600 carries a malformed FCI catalogue code "2 15 900" (group 2? section 15?), not 215: a Wikidata error to report upstream, the FCI export gives 215.
-- [ ] **BMAL** "Belgian Malenois" → `belgian-malinois` · FCI 15 BELGIAN SHEPHERD DOG · Q38494
-  - doubt: Malinois is a variety of FCI 15 Belgian Shepherd Dog; Parker writes "Malenois".
-  - doubt: FCI 15 covers four varieties (Groenendael, Tervueren, Malinois, Laekenois). Kept as one site breed per Parker abbreviation (BELS, BMAL, TURV); the POM -> german-spitz precedent would instead merge them under one id with variants.
-  - alternative: FCI 15 BELGIAN SHEPHERD DOG · Q37624: Belgian Shepherd, the whole FCI breed
-- [ ] **COLL** "Collie" → `rough-collie` · FCI 156 COLLIE ROUGH · Q38650
-  - doubt: AKC "Collie" covers the Rough and the Smooth coats, which the FCI splits into 156 and 296; Parker does not say which coat its dogs had.
-  - alternative: FCI 296 COLLIE SMOOTH · Q38790: Smooth Collie
-- [ ] **CPAT** "Cane Paratore" → `cane-paratore` · no FCI · Q5032220
-  - doubt: Wikidata item found by label search on "Cane Paratore": its English label is "Cane Toccatore". Check that both names mean the same dogs.
-  - no FCI: Italian herding dog type, not in the FCI nomenclature.
-- [ ] **DACH** "Dachshund" → `dachshund` · FCI 148 DACHSHUND · Q29099
-  - doubt: FCI 148 has three sizes and three coats; Parker does not say which ones its dogs had.
-- [ ] **FOXH** "Foxhound" → `english-foxhound` · FCI 159 ENGLISH FOXHOUND · Q37789
-  - doubt: Parker writes only "Foxhound": the AKC recognises both the English and the American Foxhound. English is a guess from the name order, nothing in supplement 1 decides it.
-  - alternative: FCI 303 AMERICAN FOXHOUND · Q37514: American Foxhound
-- [ ] **INCA** "Peruvian Hairless dog" → `peruvian-hairless-dog` · FCI 310 PERUVIAN HAIRLESS DOG · Q38874
-  - doubt: FCI 310 has three sizes; Parker abbreviation INCA (Peruvian Inca Orchid) does not say which.
-- [ ] **JACK** "Jack Russell Terrier" → `jack-russell-terrier` · FCI 345 JACK RUSSELL TERRIER · Q38287
-  - doubt: In the United States "Jack Russell" is used loosely for Parson and Russell types; part of the dogs are European (Vaysse 2011, prefix JRT).
-  - alternative: FCI 339 PARSON RUSSELL TERRIER · Q38880: Parson Russell Terrier
-- [ ] **KEES** "Keeshond" → `keeshond` · FCI 97 GERMAN SPITZ · Q38843
-  - doubt: The FCI files the Keeshond as the Wolfspitz size of 97 German Spitz. Kept as its own site breed; the POM precedent (german-spitz, variant pomeranian) would merge it into german-spitz and change the reviewed display name "Pomeranian (German Spitz)".
-  - alternative: FCI 97 GERMAN SPITZ · Q38655: German Spitz
-- [ ] **LVMD** "Levriero Meridionale" → `levriero-meridionale` · no FCI · Q6535835
-  - doubt: Wikidata item is a "dog type", not a breed.
-  - no FCI: Southern Italian sighthound type, not in the FCI nomenclature.
-- [ ] **MAAB** "Mastino Abruzzese" → `mastino-abruzzese` · no FCI · Q3851647
-  - doubt: Some authors treat the Mastino Abruzzese as the mountain type of FCI 201 Maremma and Abruzzes Sheepdog. Wikidata item is a "dog type".
-  - alternative: FCI 201 MAREMMA AND THE ABRUZZES SHEEPDOG · Q21074: Maremma and the Abruzzes Sheepdog
-  - no FCI: Abruzzese flock-guardian type, not recognised by the FCI apart from 201.
-- [ ] **MNTY** "Toy Mnachester Terrier" → `toy-manchester-terrier` · FCI 71 MANCHESTER TERRIER · Q39407
-  - doubt: The AKC files the Toy as a variety of the Manchester Terrier; FCI 71 has no toy size, and the FCI toy counterpart is 13 English Toy Terrier (Black & Tan). Parker writes "Mnachester".
-  - alternative: FCI 13 ENGLISH TOY TERRIER (BLACK &TAN) · Q37782: English Toy Terrier (Black & Tan)
-  - alternative: FCI 71 MANCHESTER TERRIER · Q38387: Manchester Terrier item
-- [ ] **NELK** "Norwegian Elkhound" → `norwegian-elkhound` · FCI 242 NORWEGIAN ELKHOUND GREY · Q38803
-  - doubt: FCI splits the grey (242) and the black (268) Norwegian Elkhound; the AKC breed is the grey one.
-  - alternative: FCI 268 NORWEGIAN ELKHOUND BLACK · Q38961: Black Norwegian Elkhound
-- [ ] **PAPI** "Papillon" → `papillon` · FCI 77 CONTINENTAL TOY SPANIEL · Q38115
-  - doubt: FCI 77 Continental Toy Spaniel covers the Papillon (erect ears) and the Phalène (drop ears); Parker names the Papillon only.
-- [ ] **TURV** "Belgian Tervuren" → `belgian-tervuren` · FCI 15 BELGIAN SHEPHERD DOG · Q38679
-  - doubt: Tervueren is a variety of FCI 15 Belgian Shepherd Dog.
-  - doubt: FCI 15 covers four varieties (Groenendael, Tervueren, Malinois, Laekenois). Kept as one site breed per Parker abbreviation (BELS, BMAL, TURV); the POM -> german-spitz precedent would instead merge them under one id with variants.
-  - alternative: FCI 15 BELGIAN SHEPHERD DOG · Q37624: Belgian Shepherd, the whole FCI breed
-- [ ] **LMUN** "Large Munsterlander" → `large-munsterlander` · FCI 118 LARGE MUNSTERLANDER · Q38777
-  - doubt: The 3 dogs carry the leaf prefix KMUN (data/manual/parker-leaf-prefixes.json): K could stand for Kleiner (Small) Münsterländer, FCI 102, absent from supplement 1.
-  - alternative: FCI 102 KLEINER MÜNSTERLÄNDER · Q38036: Small Münsterländer (Kleiner Münsterländer)
-- [ ] **AKIT** "Akita" → `american-akita` · FCI 344 AMERICAN AKITA · Q37534 · *reviewed*
+- [x] **AKIT** "Akita" → `american-akita` · FCI 344 AMERICAN AKITA · Q37534 · *reviewed*
   - doubt: Parker never says whether its Akitas are of the Japanese or the American type: the attachment to 344 is an inference.
   - doubt: FCI country of 344 is JAPAN; Wikidata Q37534 P495 is United States.
   - alternative: FCI 255 AKITA · Q29164: Akita (Japanese type), same name as Parker
-- [ ] **BRUS** "Brussels Griffon" → `brussels-griffon` · FCI 80 GRIFFON BRUXELLOIS · Q38889 · *reviewed*
+- [x] **BRUS** "Brussels Griffon" → `brussels-griffon` · FCI 80 GRIFFON BRUXELLOIS · Q38889 · *reviewed*
   - doubt: Kept on FCI 80 only (Paul, 2026-11-04); 81 and 82 stay as alternatives because the coat of the 2 dogs is unknown.
   - doubt: The FCI splits this dog into three breeds: 80 Griffon bruxellois, 81 Griffon belge, 82 Petit brabançon (section "Small Belgian Dogs"). The AKC "Brussels Griffon" covers the three coats.
   - doubt: Wikidata Q38889 carries the three FCI codes 080, 081 and 082 at once, while Q38055 (Griffon belge) and Q13631411 (Petit brabançon) exist as separate items without FCI code.
   - alternative: FCI 81 GRIFFON BELGE · Q38055: Griffon belge (rough, black)
   - alternative: FCI 82 PETIT BRABANÇON · Q13631411: Petit brabançon (smooth coat)
-- [ ] **POM** "Pomeranian" → `german-spitz` (pomeranian) · FCI 97 GERMAN SPITZ · Q38655 · *reviewed*
+- [x] **POM** "Pomeranian" → `german-spitz` (pomeranian) · FCI 97 GERMAN SPITZ · Q38655 · *reviewed*
   - doubt: Variant label "pomeranian" is the Parker (AKC) name; the FCI standard names this size Zwergspitz / Pomeranian.
   - alternative: Q39579: Wikidata item "Pomeranian" (no FCI code), for labels and image of the variety
-- [ ] **MPOO** "Poodle - Miniature" → `poodle` (miniature) · FCI 172 POODLE · Q38904 · *reviewed*
+- [x] **MPOO** "Poodle - Miniature" → `poodle` (miniature) · FCI 172 POODLE · Q38904 · *reviewed*
   - doubt: Variant labels are Parker (AKC) names (Paul, 2026-11-04); no equivalence with the four FCI sizes (toy, miniature, medium, standard) is claimed.
   - doubt: Not in the 30-breed sample: no leaf in tree.json yet.
   - alternative: Q3514138: Wikidata item "Miniature Poodle" for the variety
-- [ ] **TPOO** "Poodle - Toy" → `poodle` (toy) · FCI 172 POODLE · Q38904 · *reviewed*
+- [x] **TPOO** "Poodle - Toy" → `poodle` (toy) · FCI 172 POODLE · Q38904 · *reviewed*
   - doubt: Not in the 30-breed sample: no leaf in tree.json yet.
   - alternative: Q11831662: Wikidata item "Toy Poodle" for the variety
-- [ ] **RATT** "Rat Terrier" → `rat-terrier` · no FCI · Q38431 · *reviewed*
+- [x] **RATT** "Rat Terrier" → `rat-terrier` · no FCI · Q38431 · *reviewed*
   - doubt: Origin and recognition will have to come from Wikidata or another source than the FCI. Wikidata also has Q5441578 "Feist" (dog type), the ancestor named in PLAN.md.
   - no FCI: No FCI breed of that name or close to it in the FCI nomenclature (fci-breeds export, commit 88aaca5).
-- [ ] **XOLO** "Xoloitzcuintle" → `xoloitzcuintle` (standard) · FCI 234 XOLOITZCUINTLE · Q38856 · *reviewed*
+- [x] **XOLO** "Xoloitzcuintle" → `xoloitzcuintle` (standard) · FCI 234 XOLOITZCUINTLE · Q38856 · *reviewed*
   - doubt: Clade marked * (< 50 % bootstrap) in supplement 1.
   - doubt: Variant labels are Parker (AKC) names (Paul, 2026-11-04); the FCI standard defines three sizes (standard, intermediate, miniature). Label "standard" for the unqualified Parker entry is an assumption.
-- [ ] **MXOL** "Xoloitzcuintle - Miniature" → `xoloitzcuintle` (miniature) · FCI 234 XOLOITZCUINTLE · Q38856 · *reviewed*
+- [x] **MXOL** "Xoloitzcuintle - Miniature" → `xoloitzcuintle` (miniature) · FCI 234 XOLOITZCUINTLE · Q38856 · *reviewed*
   - doubt: Its 5 dogs form 4 fragments in the full Parker tree, 2 of them next to XOLO: grouping the variants does not make the breed one subtree.
   - doubt: Clade written "NewWorld*" (no space) in supplement 1.
   - doubt: Not in the 30-breed sample: no leaf in tree.json yet.
-- [ ] **SALU** "Saluki" → `saluki` · FCI 269 SALUKI · Q39108 · *reviewed*
+- [x] **SALU** "Saluki" → `saluki` · FCI 269 SALUKI · Q39108 · *reviewed*
   - doubt: Origin on the map: region "Middle East" as written by the FCI (Paul, 2026-11-04); Wikidata P495 "Arabian Peninsula" is only reported.
   - doubt: Parker: 9 of the 19 Salukis were collected in the country of origin (COO column); those from the Middle East form several paraphyletic groups.
-- [ ] **MAST** "English Mastiff" → `mastiff` · FCI 264 MASTIFF · Q38418 · *reviewed*
+- [x] **MAST** "English Mastiff" → `mastiff` · FCI 264 MASTIFF · Q38418 · *reviewed*
   - doubt: Wikidata P495 is England (no ISO code), FCI says GREAT BRITAIN: the map will need GB.
+- [x] **AESK** "American Eskimo Dog" → `american-eskimo-dog` · no FCI · Q37699 · *reviewed*
+  - doubt: Descends from German Spitz dogs brought to the United States; the nearest FCI standard is 97 German Spitz.
+  - alternative: FCI 97 GERMAN SPITZ · Q38655: German Spitz, nearest FCI standard
+  - no FCI: Not in the FCI nomenclature: AKC breed of the United States.
+- [x] **ANAT** "Anatolian Shepherd" → `anatolian-shepherd` · FCI 331 KANGAL SHEPHERD DOG · Q37541 · *reviewed*
+  - doubt: FCI 331 is named KANGAL SHEPHERD DOG (the FCI renamed the Anatolian Shepherd Dog); Wikidata keeps a separate item Q38508 "Kangal Shepherd Dog". Some clubs treat Kangal and Anatolian Shepherd as two breeds.
+  - alternative: Q38508: Kangal Shepherd Dog, separate Wikidata item
+- [x] **BELS** "Belgian Sheepdog" → `belgian-groenendael` · FCI 15 BELGIAN SHEPHERD DOG · Q38399 · *reviewed*
+  - doubt: AKC "Belgian Sheepdog" is the Groenendael variety of FCI 15 Belgian Shepherd Dog.
+  - doubt: FCI 15 covers four varieties (Groenendael, Tervueren, Malinois, Laekenois). Kept as one site breed per Parker abbreviation (BELS, BMAL, TURV); the POM -> german-spitz precedent would instead merge them under one id with variants.
+  - alternative: FCI 15 BELGIAN SHEPHERD DOG · Q37624: Belgian Shepherd, the whole FCI breed
+- [x] **BICH** "Bichon Frise" → `bichon-frise` · FCI 215 BICHON FRISE · Q37600 · *reviewed*
+  - doubt: Wikidata Q37600 carries a malformed FCI catalogue code "2 15 900" (group 2? section 15?), not 215: a Wikidata error to report upstream, the FCI export gives 215.
+- [x] **BMAL** "Belgian Malenois" → `belgian-malinois` · FCI 15 BELGIAN SHEPHERD DOG · Q38494 · *reviewed*
+  - doubt: Malinois is a variety of FCI 15 Belgian Shepherd Dog; Parker writes "Malenois".
+  - doubt: FCI 15 covers four varieties (Groenendael, Tervueren, Malinois, Laekenois). Kept as one site breed per Parker abbreviation (BELS, BMAL, TURV); the POM -> german-spitz precedent would instead merge them under one id with variants.
+  - alternative: FCI 15 BELGIAN SHEPHERD DOG · Q37624: Belgian Shepherd, the whole FCI breed
+- [x] **COLL** "Collie" → `rough-collie` · FCI 156 COLLIE ROUGH · Q38650 · *reviewed*
+  - doubt: AKC "Collie" covers the Rough and the Smooth coats, which the FCI splits into 156 and 296; Parker does not say which coat its dogs had.
+  - alternative: FCI 296 COLLIE SMOOTH · Q38790: Smooth Collie
+- [x] **CPAT** "Cane Paratore" → `cane-paratore` · no FCI · Q5032220 · *reviewed*
+  - doubt: Wikidata item found by label search on "Cane Paratore": its English label is "Cane Toccatore". Check that both names mean the same dogs.
+  - no FCI: Italian herding dog type, not in the FCI nomenclature.
+- [x] **DACH** "Dachshund" → `dachshund` · FCI 148 DACHSHUND · Q29099 · *reviewed*
+  - doubt: FCI 148 has three sizes and three coats; Parker does not say which ones its dogs had.
+- [x] **FOXH** "Foxhound" → `english-foxhound` · FCI 159 ENGLISH FOXHOUND · Q37789 · *reviewed*
+  - doubt: Parker writes only "Foxhound": the AKC recognises both the English and the American Foxhound. English is a guess from the name order, nothing in supplement 1 decides it.
+  - alternative: FCI 303 AMERICAN FOXHOUND · Q37514: American Foxhound
+- [x] **INCA** "Peruvian Hairless dog" → `peruvian-hairless-dog` · FCI 310 PERUVIAN HAIRLESS DOG · Q38874 · *reviewed*
+  - doubt: FCI 310 has three sizes; Parker abbreviation INCA (Peruvian Inca Orchid) does not say which.
+- [x] **JACK** "Jack Russell Terrier" → `jack-russell-terrier` · FCI 345 JACK RUSSELL TERRIER · Q38287 · *reviewed*
+  - doubt: In the United States "Jack Russell" is used loosely for Parson and Russell types; part of the dogs are European (Vaysse 2011, prefix JRT).
+  - alternative: FCI 339 PARSON RUSSELL TERRIER · Q38880: Parson Russell Terrier
+- [x] **KEES** "Keeshond" → `keeshond` · FCI 97 GERMAN SPITZ · Q38843 · *reviewed*
+  - doubt: The FCI files the Keeshond as the Wolfspitz size of 97 German Spitz. Kept as its own site breed; the POM precedent (german-spitz, variant pomeranian) would merge it into german-spitz and change the reviewed display name "Pomeranian (German Spitz)".
+  - alternative: FCI 97 GERMAN SPITZ · Q38655: German Spitz
+- [x] **LVMD** "Levriero Meridionale" → `levriero-meridionale` · no FCI · Q6535835 · *reviewed*
+  - doubt: Wikidata item is a "dog type", not a breed.
+  - no FCI: Southern Italian sighthound type, not in the FCI nomenclature.
+- [x] **MAAB** "Mastino Abruzzese" → `mastino-abruzzese` · no FCI · Q3851647 · *reviewed*
+  - doubt: Some authors treat the Mastino Abruzzese as the mountain type of FCI 201 Maremma and Abruzzes Sheepdog. Wikidata item is a "dog type".
+  - alternative: FCI 201 MAREMMA AND THE ABRUZZES SHEEPDOG · Q21074: Maremma and the Abruzzes Sheepdog
+  - no FCI: Abruzzese flock-guardian type, not recognised by the FCI apart from 201.
+- [x] **MNTY** "Toy Mnachester Terrier" → `toy-manchester-terrier` · FCI 71 MANCHESTER TERRIER · Q39407 · *reviewed*
+  - doubt: The AKC files the Toy as a variety of the Manchester Terrier; FCI 71 has no toy size, and the FCI toy counterpart is 13 English Toy Terrier (Black & Tan). Parker writes "Mnachester".
+  - alternative: FCI 13 ENGLISH TOY TERRIER (BLACK &TAN) · Q37782: English Toy Terrier (Black & Tan)
+  - alternative: FCI 71 MANCHESTER TERRIER · Q38387: Manchester Terrier item
+- [x] **NELK** "Norwegian Elkhound" → `norwegian-elkhound` · FCI 242 NORWEGIAN ELKHOUND GREY · Q38803 · *reviewed*
+  - doubt: FCI splits the grey (242) and the black (268) Norwegian Elkhound; the AKC breed is the grey one.
+  - alternative: FCI 268 NORWEGIAN ELKHOUND BLACK · Q38961: Black Norwegian Elkhound
+- [x] **PAPI** "Papillon" → `papillon` · FCI 77 CONTINENTAL TOY SPANIEL · Q38115 · *reviewed*
+  - doubt: FCI 77 Continental Toy Spaniel covers the Papillon (erect ears) and the Phalène (drop ears); Parker names the Papillon only.
+- [x] **TURV** "Belgian Tervuren" → `belgian-tervuren` · FCI 15 BELGIAN SHEPHERD DOG · Q38679 · *reviewed*
+  - doubt: Tervueren is a variety of FCI 15 Belgian Shepherd Dog.
+  - doubt: FCI 15 covers four varieties (Groenendael, Tervueren, Malinois, Laekenois). Kept as one site breed per Parker abbreviation (BELS, BMAL, TURV); the POM -> german-spitz precedent would instead merge them under one id with variants.
+  - alternative: FCI 15 BELGIAN SHEPHERD DOG · Q37624: Belgian Shepherd, the whole FCI breed
+- [x] **LMUN** "Large Munsterlander" → `large-munsterlander` · FCI 118 LARGE MUNSTERLANDER · Q38777 · *reviewed*
+  - doubt: The 3 dogs carry the leaf prefix KMUN (data/manual/parker-leaf-prefixes.json): K could stand for Kleiner (Small) Münsterländer, FCI 102, absent from supplement 1.
+  - alternative: FCI 102 KLEINER MÜNSTERLÄNDER · Q38036: Small Münsterländer (Kleiner Münsterländer)
 
 ## 3. Origins (105)
 

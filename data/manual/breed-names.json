@@ -562,7 +562,7 @@
 					"note": "German Spitz, nearest FCI standard"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AFGH",
@@ -654,7 +654,7 @@
 					"note": "Kangal Shepherd Dog, separate Wikidata item"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "AUCD",
@@ -747,7 +747,7 @@
 					"note": "Belgian Shepherd, the whole FCI breed"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BERD",
@@ -777,7 +777,7 @@
 				"Wikidata Q37600 carries a malformed FCI catalogue code \"2 15 900\" (group 2? section 15?), not 215: a Wikidata error to report upstream, the FCI export gives 215."
 			],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BLDH",
@@ -814,7 +814,7 @@
 					"note": "Belgian Shepherd, the whole FCI breed"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "BMD",
@@ -1120,7 +1120,7 @@
 			"fci": {
 				"number": 156
 			},
-			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Collie\" = FCI 156 \"COLLIE ROUGH\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 156.",
+			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Collie\" = FCI 156 \"COLLIE ROUGH\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 156. Rough Collie kept (Paul, 2026-12-04).",
 			"doubts": [
 				"AKC \"Collie\" covers the Rough and the Smooth coats, which the FCI splits into 156 and 296; Parker does not say which coat its dogs had."
 			],
@@ -1131,7 +1131,7 @@
 					"note": "Smooth Collie"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "COOK",
@@ -1177,7 +1177,7 @@
 				"Wikidata item found by label search on \"Cane Paratore\": its English label is \"Cane Toccatore\". Check that both names mean the same dogs."
 			],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "DACH",
@@ -1193,7 +1193,7 @@
 				"FCI 148 has three sizes and three coats; Parker does not say which ones its dogs had."
 			],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "DALM",
@@ -1386,7 +1386,7 @@
 			"fci": {
 				"number": 159
 			},
-			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Foxhound\" = FCI 159 \"ENGLISH FOXHOUND\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 159.",
+			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Foxhound\" = FCI 159 \"ENGLISH FOXHOUND\". Wikidata item carrying FCI catalogue code (P528, qualifier P972=Q38603) 159. English Foxhound kept (Paul, 2026-12-04).",
 			"doubts": [
 				"Parker writes only \"Foxhound\": the AKC recognises both the English and the American Foxhound. English is a guess from the name order, nothing in supplement 1 decides it."
 			],
@@ -1397,7 +1397,7 @@
 					"note": "American Foxhound"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "GLEN",
@@ -1567,7 +1567,7 @@
 				"FCI 310 has three sizes; Parker abbreviation INCA (Peruvian Inca Orchid) does not say which."
 			],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "ISET",
@@ -1645,7 +1645,7 @@
 					"note": "Parson Russell Terrier"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "KEES",
@@ -1667,7 +1667,7 @@
 					"note": "German Spitz"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "KELP",
@@ -1782,7 +1782,7 @@
 				"Wikidata item is a \"dog type\", not a breed."
 			],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "MAAB",
@@ -1805,7 +1805,7 @@
 					"note": "Maremma and the Abruzzes Sheepdog"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "MALT",
@@ -1844,7 +1844,7 @@
 			"fci": {
 				"number": 71
 			},
-			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Toy Mnachester Terrier\" = FCI 71 \"MANCHESTER TERRIER\". Wikidata Q39407 found by label search: it carries no FCI catalogue code.",
+			"basis": "Draft (Claude Code, 2026-11-09). Parker \"Toy Mnachester Terrier\" = FCI 71 \"MANCHESTER TERRIER\". Wikidata Q39407 found by label search: it carries no FCI catalogue code. Own page attached to FCI 71 kept (Paul, 2026-12-04).",
 			"doubts": [
 				"The AKC files the Toy as a variety of the Manchester Terrier; FCI 71 has no toy size, and the FCI toy counterpart is 13 English Toy Terrier (Black & Tan). Parker writes \"Mnachester\"."
 			],
@@ -1860,7 +1860,7 @@
 					"note": "Manchester Terrier item"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "NEAP",
@@ -1896,7 +1896,7 @@
 					"note": "Black Norwegian Elkhound"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "NEWF",
@@ -1982,7 +1982,7 @@
 				"FCI 77 Continental Toy Spaniel covers the Papillon (erect ears) and the Phalène (drop ears); Parker names the Papillon only."
 			],
 			"alternatives": [],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "PARS",
@@ -2342,7 +2342,7 @@
 					"note": "Belgian Shepherd, the whole FCI breed"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"abbrev": "TYFX",
@@ -2506,7 +2506,7 @@
 					"note": "Small Münsterländer (Kleiner Münsterländer)"
 				}
 			],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
