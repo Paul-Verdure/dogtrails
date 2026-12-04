@@ -15,7 +15,7 @@
 		]
 	},
 	"generatedBy": "scripts/fetch-credits.ts",
-	"generatedAt": "2026-11-09T10:23:09.807Z",
+	"generatedAt": "2026-12-04T09:45:12.096Z",
 	"images": [
 		{
 			"breedId": "afghan-hound",
@@ -39,7 +39,31 @@
 				"width": 2047,
 				"height": 1764
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "airedale-terrier",
+			"file": "Airedale terrier head, Josselin 01.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Airedale_terrier_head,_Josselin_01.jpg",
+			"author": "Amélie Tsaag Valren",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 4.0",
+				"url": "https://creativecommons.org/licenses/by-sa/4.0"
+			},
+			"thumb": {
+				"path": "photos/airedale-terrier.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Airedale_terrier_head%2C_Josselin_01.jpg/960px-Airedale_terrier_head%2C_Josselin_01.jpg",
+				"width": 640,
+				"height": 480
+			},
+			"original": {
+				"width": 4000,
+				"height": 3000
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "alaskan-malamute",
@@ -63,7 +87,7 @@
 				"width": 640,
 				"height": 519
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "american-akita",
@@ -87,7 +111,7 @@
 				"width": 1600,
 				"height": 1482
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "american-cocker-spaniel",
@@ -111,7 +135,7 @@
 				"width": 3280,
 				"height": 2187
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "american-eskimo-dog",
@@ -135,7 +159,7 @@
 				"width": 2873,
 				"height": 2440
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "american-hairless-terrier",
@@ -159,7 +183,7 @@
 				"width": 1536,
 				"height": 2304
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "american-staffordshire-terrier",
@@ -183,15 +207,15 @@
 				"width": 599,
 				"height": 633
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "anatolian-shepherd",
 			"file": "Kangal-welpen-de 003.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Kangal-welpen-de_003.jpg",
-			"author": "No machine-readable author provided. Dfence~commonswiki assumed (based on copyright claims).",
-			"authorFrom": "commons-extmetadata",
+			"author": "Dfence (Commons user)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -207,7 +231,7 @@
 				"width": 598,
 				"height": 471
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "australian-cattle-dog",
@@ -231,15 +255,15 @@
 				"width": 800,
 				"height": 640
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "australian-kelpie",
 			"file": "Bashyr.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Bashyr.jpg",
-			"author": "Yirr-ma at Dutch Wikipedia",
-			"authorFrom": "commons-extmetadata",
+			"author": "D.N. Geerlings (Yirr-ma, Dutch Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 2.5 nl",
@@ -255,7 +279,7 @@
 				"width": 800,
 				"height": 600
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "australian-shepherd",
@@ -279,7 +303,7 @@
 				"width": 437,
 				"height": 600
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "australian-silky-terrier",
@@ -303,15 +327,15 @@
 				"width": 4784,
 				"height": 3417
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "australian-terrier",
 			"file": "Australian Terrier 002 U.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Australian_Terrier_002_U.jpg",
-			"author": "I, Lilly M",
-			"authorFrom": "commons-extmetadata",
+			"author": "Lilly M",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -327,7 +351,7 @@
 				"width": 2400,
 				"height": 1734
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "azawakh",
@@ -351,7 +375,7 @@
 				"width": 911,
 				"height": 933
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "basenji",
@@ -375,7 +399,7 @@
 				"width": 1721,
 				"height": 1269
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "basset-hound",
@@ -399,7 +423,7 @@
 				"width": 3264,
 				"height": 2448
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "beagle",
@@ -423,7 +447,7 @@
 				"width": 3008,
 				"height": 2000
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "bearded-collie",
@@ -447,7 +471,7 @@
 				"width": 2816,
 				"height": 2112
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "bedlington-terrier",
@@ -471,7 +495,7 @@
 				"width": 2816,
 				"height": 2120
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "belgian-groenendael",
@@ -495,7 +519,7 @@
 				"width": 403,
 				"height": 500
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "belgian-malinois",
@@ -519,7 +543,7 @@
 				"width": 1656,
 				"height": 1104
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "belgian-tervuren",
@@ -543,15 +567,15 @@
 				"width": 500,
 				"height": 333
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "berger-picard",
 			"file": "Owczarek pikardyjski 63.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Owczarek_pikardyjski_63.jpg",
-			"author": "No machine-readable author provided. Pleple2000 assumed (based on copyright claims).",
-			"authorFrom": "commons-extmetadata",
+			"author": "Pleple2000",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -567,15 +591,15 @@
 				"width": 2178,
 				"height": 1852
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "bernese-mountain-dog",
 			"file": "Bouviers Bernois Ganjo.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Bouviers_Bernois_Ganjo.jpg",
-			"author": "Ganjo http://fr.wikipedia.org/wiki/Utilisateur:Ganjo",
-			"authorFrom": "commons-extmetadata",
+			"author": "Ganjo (French Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -591,7 +615,7 @@
 				"width": 320,
 				"height": 301
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "bichon-frise",
@@ -615,7 +639,7 @@
 				"width": 2126,
 				"height": 1535
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "black-russian-terrier",
@@ -639,7 +663,7 @@
 				"width": 799,
 				"height": 524
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "bloodhound",
@@ -663,7 +687,31 @@
 				"width": 512,
 				"height": 488
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "boerboel",
+			"file": "Boerboel fawn.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Boerboel_fawn.jpg",
+			"author": "Jln115",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 4.0",
+				"url": "https://creativecommons.org/licenses/by-sa/4.0"
+			},
+			"thumb": {
+				"path": "photos/boerboel.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Boerboel_fawn.jpg/960px-Boerboel_fawn.jpg",
+				"width": 640,
+				"height": 310
+			},
+			"original": {
+				"width": 2650,
+				"height": 1285
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "border-collie",
@@ -687,7 +735,7 @@
 				"width": 4000,
 				"height": 3000
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "border-terrier",
@@ -711,7 +759,7 @@
 				"width": 720,
 				"height": 960
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "borzoi",
@@ -735,7 +783,7 @@
 				"width": 600,
 				"height": 447
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "boston-terrier",
@@ -759,15 +807,15 @@
 				"width": 1033,
 				"height": 882
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "bouvier-des-flandres",
 			"file": "Bouvier.JPG",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Bouvier.JPG",
-			"author": "Basco at Dutch Wikipedia",
-			"authorFrom": "commons-extmetadata",
+			"author": "Basco (Dutch Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -783,7 +831,7 @@
 				"width": 736,
 				"height": 552
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "boxer",
@@ -807,7 +855,7 @@
 				"width": 588,
 				"height": 480
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "briard",
@@ -831,7 +879,7 @@
 				"width": 1600,
 				"height": 1200
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "brittany",
@@ -855,7 +903,7 @@
 				"width": 2000,
 				"height": 1472
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "brussels-griffon",
@@ -879,7 +927,7 @@
 				"width": 300,
 				"height": 250
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "bull-terrier",
@@ -903,7 +951,7 @@
 				"width": 2228,
 				"height": 1988
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "bulldog",
@@ -927,7 +975,31 @@
 				"width": 3456,
 				"height": 2304
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "bullmastiff",
+			"file": "Bullmastiff Lotte.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Bullmastiff_Lotte.jpg",
+			"author": "Maja Dumat",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by",
+				"name": "CC BY 2.0",
+				"url": "https://creativecommons.org/licenses/by/2.0"
+			},
+			"thumb": {
+				"path": "photos/bullmastiff.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bullmastiff_Lotte.jpg/960px-Bullmastiff_Lotte.jpg",
+				"width": 640,
+				"height": 428
+			},
+			"original": {
+				"width": 2956,
+				"height": 1975
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "cairn-terrier",
@@ -951,7 +1023,7 @@
 				"width": 1600,
 				"height": 1200
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "cane-corso",
@@ -975,7 +1047,7 @@
 				"width": 4714,
 				"height": 3692
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "cane-paratore",
@@ -999,7 +1071,31 @@
 				"width": 512,
 				"height": 384
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "cardigan-welsh-corgi",
+			"file": "Welsh Corgi Cardigan named Flow 2020 6.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Welsh_Corgi_Cardigan_named_Flow_2020_6.jpg",
+			"author": "GrzegorzWicher",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 4.0",
+				"url": "https://creativecommons.org/licenses/by-sa/4.0"
+			},
+			"thumb": {
+				"path": "photos/cardigan-welsh-corgi.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Welsh_Corgi_Cardigan_named_Flow_2020_6.jpg/960px-Welsh_Corgi_Cardigan_named_Flow_2020_6.jpg",
+				"width": 640,
+				"height": 425
+			},
+			"original": {
+				"width": 2858,
+				"height": 1899
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "cavalier-king-charles-spaniel",
@@ -1023,7 +1119,7 @@
 				"width": 1017,
 				"height": 832
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "chihuahua",
@@ -1047,7 +1143,7 @@
 				"width": 1650,
 				"height": 1276
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "chinese-crested-dog",
@@ -1071,7 +1167,31 @@
 				"width": 3008,
 				"height": 2000
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "chinook",
+			"file": "Chinook Olympics 07 020.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Chinook_Olympics_07_020.jpg",
+			"author": "jude",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by",
+				"name": "CC BY 2.0",
+				"url": "https://creativecommons.org/licenses/by/2.0"
+			},
+			"thumb": {
+				"path": "photos/chinook.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chinook_Olympics_07_020.jpg/960px-Chinook_Olympics_07_020.jpg",
+				"width": 640,
+				"height": 560
+			},
+			"original": {
+				"width": 2258,
+				"height": 1974
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "chow-chow",
@@ -1095,7 +1215,7 @@
 				"width": 2952,
 				"height": 3690
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "cirneco-dell-etna",
@@ -1119,7 +1239,7 @@
 				"width": 850,
 				"height": 808
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "coton-de-tulear",
@@ -1143,7 +1263,7 @@
 				"width": 680,
 				"height": 508
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "curly-coated-retriever",
@@ -1167,7 +1287,7 @@
 				"width": 4752,
 				"height": 3168
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "dachshund",
@@ -1191,7 +1311,7 @@
 				"width": 500,
 				"height": 336
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "dalmatian",
@@ -1215,7 +1335,7 @@
 				"width": 486,
 				"height": 447
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "dobermann",
@@ -1239,15 +1359,15 @@
 				"width": 409,
 				"height": 493
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "dogue-de-bordeaux",
 			"file": "DJT 0086.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:DJT_0086.jpg",
-			"author": "DJT at Dutch Wikipedia",
-			"authorFrom": "commons-extmetadata",
+			"author": "DJT (Dutch Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 2.5",
@@ -1263,7 +1383,7 @@
 				"width": 1936,
 				"height": 1296
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "english-cocker-spaniel",
@@ -1287,15 +1407,15 @@
 				"width": 3456,
 				"height": 5184
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "english-foxhound",
 			"file": "English Foxhound.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:English_Foxhound.jpg",
-			"author": "Chasse_a_courre.jpg: Luna04 at fr.wikipedia derivative work: Anka Friedrich (talk)",
-			"authorFrom": "commons-extmetadata",
+			"author": "Luna04 (French Wikipedia); derivative work by Anka Friedrich",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -1311,7 +1431,31 @@
 				"width": 344,
 				"height": 258
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "english-setter",
+			"file": "English Setter 04.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:English_Setter_04.jpg",
+			"author": "Sagaciousphil",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 3.0",
+				"url": "https://creativecommons.org/licenses/by-sa/3.0"
+			},
+			"thumb": {
+				"path": "photos/english-setter.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/English_Setter_04.jpg/960px-English_Setter_04.jpg",
+				"width": 640,
+				"height": 480
+			},
+			"original": {
+				"width": 3264,
+				"height": 2448
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "english-springer-spaniel",
@@ -1335,7 +1479,7 @@
 				"width": 206,
 				"height": 300
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "eurasier",
@@ -1359,7 +1503,7 @@
 				"width": 2288,
 				"height": 1712
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "field-spaniel",
@@ -1383,15 +1527,39 @@
 				"width": 2106,
 				"height": 2184
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "finnish-spitz",
+			"file": "Finnishspitzpysty2.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Finnishspitzpysty2.jpg",
+			"author": "Canarian",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by",
+				"name": "CC BY 4.0",
+				"url": "https://creativecommons.org/licenses/by/4.0"
+			},
+			"thumb": {
+				"path": "photos/finnish-spitz.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Finnishspitzpysty2.jpg/960px-Finnishspitzpysty2.jpg",
+				"width": 640,
+				"height": 649
+			},
+			"original": {
+				"width": 1416,
+				"height": 1437
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "flat-coated-retriever",
 			"file": "Flat Coated Retriever - black.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Flat_Coated_Retriever_-_black.jpg",
-			"author": "I, Gunnandreassen",
-			"authorFrom": "commons-extmetadata",
+			"author": "Gunnandreassen",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -1407,7 +1575,7 @@
 				"width": 550,
 				"height": 412
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "french-bulldog",
@@ -1431,7 +1599,7 @@
 				"width": 5184,
 				"height": 3456
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "german-shepherd",
@@ -1455,15 +1623,15 @@
 				"width": 1000,
 				"height": 800
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "german-shorthaired-pointer",
 			"file": "Duitse staande korthaar 10-10-1.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Duitse_staande_korthaar_10-10-1.jpg",
-			"author": "Bonnie van den Born, http://www.bonfoto.nl",
-			"authorFrom": "commons-extmetadata",
+			"author": "Bonnie van den Born",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -1479,7 +1647,7 @@
 				"width": 332,
 				"height": 500
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "german-spitz",
@@ -1503,15 +1671,39 @@
 				"width": 1336,
 				"height": 1146
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "german-wirehaired-pointer",
+			"file": "German Wirehaired Pointer 2011.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:German_Wirehaired_Pointer_2011.jpg",
+			"author": "ad bekkers",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 3.0",
+				"url": "https://creativecommons.org/licenses/by-sa/3.0"
+			},
+			"thumb": {
+				"path": "photos/german-wirehaired-pointer.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/German_Wirehaired_Pointer_2011.jpg/960px-German_Wirehaired_Pointer_2011.jpg",
+				"width": 640,
+				"height": 503
+			},
+			"original": {
+				"width": 2184,
+				"height": 1716
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "giant-schnauzer",
 			"file": "Bvdb-riesen schnauzer.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Bvdb-riesen_schnauzer.jpg",
-			"author": "Bonnie van den Born, http://www.bonfoto.nl",
-			"authorFrom": "commons-extmetadata",
+			"author": "Bonnie van den Born",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -1527,7 +1719,7 @@
 				"width": 600,
 				"height": 401
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "glen-of-imaal-terrier",
@@ -1551,7 +1743,7 @@
 				"width": 1024,
 				"height": 1024
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "golden-retriever",
@@ -1575,7 +1767,31 @@
 				"width": 652,
 				"height": 515
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "gordon-setter",
+			"file": "Gordon Setter 16.10.2011 6pl.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Gordon_Setter_16.10.2011_6pl.jpg",
+			"author": "Pleple2000",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 3.0",
+				"url": "https://creativecommons.org/licenses/by-sa/3.0"
+			},
+			"thumb": {
+				"path": "photos/gordon-setter.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Gordon_Setter_16.10.2011_6pl.jpg/960px-Gordon_Setter_16.10.2011_6pl.jpg",
+				"width": 640,
+				"height": 558
+			},
+			"original": {
+				"width": 1852,
+				"height": 1616
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "great-dane",
@@ -1599,7 +1815,7 @@
 				"width": 500,
 				"height": 487
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "greater-swiss-mountain-dog",
@@ -1623,7 +1839,7 @@
 				"width": 2127,
 				"height": 1398
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "greenland-dog",
@@ -1647,7 +1863,7 @@
 				"width": 2816,
 				"height": 2112
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "greyhound",
@@ -1671,7 +1887,7 @@
 				"width": 1024,
 				"height": 768
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "havanese",
@@ -1695,7 +1911,7 @@
 				"width": 3648,
 				"height": 2851
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "ibizan-hound",
@@ -1719,7 +1935,7 @@
 				"width": 1749,
 				"height": 1630
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "icelandic-sheepdog",
@@ -1743,15 +1959,15 @@
 				"width": 583,
 				"height": 465
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "irish-setter",
 			"file": "Can Setter dog GFDL.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Can_Setter_dog_GFDL.jpg",
-			"author": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia) Publicada por/Publish by: Luis Miguel Bugallo Sánchez",
-			"authorFrom": "commons-extmetadata",
+			"author": "Luis Miguel Bugallo Sánchez",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -1767,7 +1983,7 @@
 				"width": 1600,
 				"height": 1200
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "irish-terrier",
@@ -1791,7 +2007,7 @@
 				"width": 1948,
 				"height": 1330
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "irish-water-spaniel",
@@ -1815,7 +2031,7 @@
 				"width": 2382,
 				"height": 2304
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "irish-wolfhound",
@@ -1839,7 +2055,7 @@
 				"width": 2877,
 				"height": 2361
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "italian-greyhound",
@@ -1863,7 +2079,7 @@
 				"width": 3787,
 				"height": 3186
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "jack-russell-terrier",
@@ -1887,7 +2103,7 @@
 				"width": 2091,
 				"height": 3136
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "japanese-chin",
@@ -1911,7 +2127,7 @@
 				"width": 300,
 				"height": 292
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "keeshond",
@@ -1935,7 +2151,7 @@
 				"width": 1161,
 				"height": 1064
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "kerry-blue-terrier",
@@ -1959,15 +2175,15 @@
 				"width": 2336,
 				"height": 2276
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "komondor",
 			"file": "Komondor Westminster Dog Show crop.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Komondor_Westminster_Dog_Show_crop.jpg",
-			"author": "Photo taken by Flickr user whartonds. Edit (cropped) by Pharaoh Hound.",
-			"authorFrom": "commons-extmetadata",
+			"author": "whartonds (Flickr); cropped by Pharaoh Hound",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 2.5",
@@ -1983,7 +2199,7 @@
 				"width": 941,
 				"height": 1030
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "kuvasz",
@@ -2007,7 +2223,7 @@
 				"width": 731,
 				"height": 363
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "labrador-retriever",
@@ -2031,7 +2247,7 @@
 				"width": 800,
 				"height": 534
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "large-munsterlander",
@@ -2055,7 +2271,7 @@
 				"width": 462,
 				"height": 388
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "leonberger",
@@ -2079,7 +2295,7 @@
 				"width": 500,
 				"height": 375
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "lhasa-apso",
@@ -2103,7 +2319,7 @@
 				"width": 1656,
 				"height": 1104
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "maltese",
@@ -2127,7 +2343,7 @@
 				"width": 212,
 				"height": 250
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "mastiff",
@@ -2151,7 +2367,7 @@
 				"width": 1500,
 				"height": 1674
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "miniature-bull-terrier",
@@ -2175,7 +2391,7 @@
 				"width": 407,
 				"height": 454
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "miniature-pinscher",
@@ -2199,7 +2415,7 @@
 				"width": 1656,
 				"height": 1104
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "miniature-schnauzer",
@@ -2223,7 +2439,7 @@
 				"width": 3501,
 				"height": 2576
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "neapolitan-mastiff",
@@ -2247,7 +2463,7 @@
 				"width": 768,
 				"height": 1024
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "newfoundland",
@@ -2271,7 +2487,7 @@
 				"width": 3072,
 				"height": 4608
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "norfolk-terrier",
@@ -2295,7 +2511,7 @@
 				"width": 473,
 				"height": 440
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "norwegian-elkhound",
@@ -2319,7 +2535,7 @@
 				"width": 600,
 				"height": 629
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "norwich-terrier",
@@ -2343,15 +2559,15 @@
 				"width": 480,
 				"height": 568
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "nova-scotia-duck-tolling-retriever",
 			"file": "Duck Toller.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Duck_Toller.jpg",
-			"author": "Cal119 at English Wikipedia",
-			"authorFrom": "commons-extmetadata",
+			"author": "Cal119 (English Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "pd",
 				"name": "Public domain",
@@ -2367,7 +2583,7 @@
 				"width": 666,
 				"height": 532
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "old-english-sheepdog",
@@ -2391,15 +2607,15 @@
 				"width": 900,
 				"height": 603
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "otterhound",
 			"file": "Two otterhounds.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Two_otterhounds.jpg",
-			"author": "No machine-readable author provided. Machinecha~commonswiki assumed (based on copyright claims).",
-			"authorFrom": "commons-extmetadata",
+			"author": "Machinecha (Commons user)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "pd",
 				"name": "Public domain",
@@ -2415,7 +2631,7 @@
 				"width": 638,
 				"height": 424
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "papillon",
@@ -2439,7 +2655,31 @@
 				"width": 1250,
 				"height": 976
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "parson-russell-terrier",
+			"file": "Parson Russell Terier.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Parson_Russell_Terier.jpg",
+			"author": "Sadnes",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 3.0",
+				"url": "https://creativecommons.org/licenses/by-sa/3.0"
+			},
+			"thumb": {
+				"path": "photos/parson-russell-terrier.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Parson_Russell_Terier.jpg/960px-Parson_Russell_Terier.jpg",
+				"width": 640,
+				"height": 456
+			},
+			"original": {
+				"width": 1680,
+				"height": 1196
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "pekingese",
@@ -2463,7 +2703,7 @@
 				"width": 2048,
 				"height": 1400
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "pembroke-welsh-corgi",
@@ -2487,7 +2727,7 @@
 				"width": 1377,
 				"height": 1032
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "peruvian-hairless-dog",
@@ -2511,7 +2751,7 @@
 				"width": 333,
 				"height": 500
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "petit-basset-griffon-vendeen",
@@ -2535,7 +2775,7 @@
 				"width": 600,
 				"height": 420
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "pharaoh-hound",
@@ -2559,7 +2799,7 @@
 				"width": 1788,
 				"height": 1788
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "poodle",
@@ -2583,7 +2823,7 @@
 				"width": 3888,
 				"height": 2592
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "portuguese-water-dog",
@@ -2607,7 +2847,7 @@
 				"width": 1000,
 				"height": 854
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "pug",
@@ -2631,15 +2871,15 @@
 				"width": 2274,
 				"height": 1988
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "puli",
 			"file": "Puli 600.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Puli_600.jpg",
-			"author": "Sannse at the English-language Wikipedia",
-			"authorFrom": "commons-extmetadata",
+			"author": "Sannse (English Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -2655,7 +2895,7 @@
 				"width": 600,
 				"height": 505
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "pumi",
@@ -2679,15 +2919,39 @@
 				"width": 600,
 				"height": 582
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "pyrenean-mountain-dog",
+			"file": "Great Pyrenees Mountain Dog 2.png",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Great_Pyrenees_Mountain_Dog_2.png",
+			"author": "HeartSpoon",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 4.0",
+				"url": "https://creativecommons.org/licenses/by-sa/4.0"
+			},
+			"thumb": {
+				"path": "photos/pyrenean-mountain-dog.png",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Great_Pyrenees_Mountain_Dog_2.png/960px-Great_Pyrenees_Mountain_Dog_2.png",
+				"width": 640,
+				"height": 427
+			},
+			"original": {
+				"width": 5616,
+				"height": 3744
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "rat-terrier",
 			"file": "AmRatTerr11 fx wb.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:AmRatTerr11_fx_wb.jpg",
-			"author": "Elf at English Wikipedia",
-			"authorFrom": "commons-extmetadata",
+			"author": "Elf (English Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -2703,15 +2967,15 @@
 				"width": 419,
 				"height": 500
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "redbone-coonhound",
 			"file": "Memphis the Redbone Coonhound (7 Nov 2004).jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Memphis_the_Redbone_Coonhound_(7_Nov_2004).jpg",
-			"author": "The original uploader was Arlawson at English Wikipedia.",
-			"authorFrom": "commons-extmetadata",
+			"author": "Arlawson (English Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -2727,7 +2991,7 @@
 				"width": 1213,
 				"height": 1197
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "rhodesian-ridgeback",
@@ -2751,7 +3015,7 @@
 				"width": 1656,
 				"height": 1104
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "rottweiler",
@@ -2775,7 +3039,31 @@
 				"width": 346,
 				"height": 506
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "rough-collie",
+			"file": "Rough Collie head.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Rough_Collie_head.jpg",
+			"author": "WisewynD",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 3.0",
+				"url": "https://creativecommons.org/licenses/by-sa/3.0"
+			},
+			"thumb": {
+				"path": "photos/rough-collie.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rough_Collie_head.jpg/960px-Rough_Collie_head.jpg",
+				"width": 640,
+				"height": 625
+			},
+			"original": {
+				"width": 1042,
+				"height": 1017
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "saint-bernard",
@@ -2799,7 +3087,7 @@
 				"width": 1200,
 				"height": 1219
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "saluki",
@@ -2823,15 +3111,15 @@
 				"width": 2266,
 				"height": 1843
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "samoyed",
 			"file": "Samojed00.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Samojed00.jpg",
-			"author": "No machine-readable author provided. Pleple2000 assumed (based on copyright claims).",
-			"authorFrom": "commons-extmetadata",
+			"author": "Pleple2000",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -2847,15 +3135,15 @@
 				"width": 1900,
 				"height": 1954
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "schipperke",
 			"file": "Schipperke0001.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Schipperke0001.jpg",
-			"author": "No machine-readable author provided. 鏑木對馬守 assumed (based on copyright claims).",
-			"authorFrom": "commons-extmetadata",
+			"author": "鏑木對馬守 (Commons user)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "pd",
 				"name": "Public domain",
@@ -2871,15 +3159,15 @@
 				"width": 800,
 				"height": 598
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "scottish-deerhound",
 			"file": "Deerhound 305.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Deerhound_305.jpg",
-			"author": "No machine-readable author provided. Pleple2000 assumed (based on copyright claims).",
-			"authorFrom": "commons-extmetadata",
+			"author": "Pleple2000",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -2895,15 +3183,15 @@
 				"width": 1812,
 				"height": 1684
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "scottish-terrier",
 			"file": "Scotish terrier burleska 2005.jpg",
 			"chosenBy": "wikidata-p18",
-			"filePage": "https://commons.wikimedia.org/wiki/File:Scotish_terrier_burleska_2005.jpg",
-			"author": "I, Mider",
-			"authorFrom": "commons-extmetadata",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Scottish_Terrier_Burleska_2005.jpg",
+			"author": "Mider (Commons user)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -2911,7 +3199,7 @@
 			},
 			"thumb": {
 				"path": "photos/scottish-terrier.jpg",
-				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Scotish_terrier_burleska_2005.jpg",
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Scottish_Terrier_Burleska_2005.jpg",
 				"width": 640,
 				"height": 640
 			},
@@ -2919,7 +3207,7 @@
 				"width": 700,
 				"height": 700
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "shar-pei",
@@ -2943,7 +3231,7 @@
 				"width": 567,
 				"height": 449
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "shetland-sheepdog",
@@ -2967,7 +3255,7 @@
 				"width": 2896,
 				"height": 1944
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "shiba-inu",
@@ -2991,7 +3279,7 @@
 				"width": 2175,
 				"height": 2563
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "shih-tzu",
@@ -3015,7 +3303,7 @@
 				"width": 665,
 				"height": 1000
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "siberian-husky",
@@ -3039,7 +3327,7 @@
 				"width": 640,
 				"height": 640
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "sloughi",
@@ -3063,7 +3351,7 @@
 				"width": 2048,
 				"height": 1536
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "soft-coated-wheaten-terrier",
@@ -3087,15 +3375,39 @@
 				"width": 600,
 				"height": 671
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "spinone-italiano",
+			"file": "Spinone Italiano.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Spinone_Italiano.jpg",
+			"author": "Caroline Granycome",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 2.0",
+				"url": "https://creativecommons.org/licenses/by-sa/2.0"
+			},
+			"thumb": {
+				"path": "photos/spinone-italiano.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Spinone_Italiano.jpg/960px-Spinone_Italiano.jpg",
+				"width": 640,
+				"height": 425
+			},
+			"original": {
+				"width": 4288,
+				"height": 2848
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "staffordshire-bull-terrier",
 			"file": "Staffie.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Staffie.jpg",
-			"author": "No machine-readable author provided. Aixeneta assumed (based on copyright claims).",
-			"authorFrom": "commons-extmetadata",
+			"author": "Aixeneta (Commons user)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "pd",
 				"name": "Public domain",
@@ -3111,7 +3423,7 @@
 				"width": 1252,
 				"height": 1808
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "standard-schnauzer",
@@ -3135,7 +3447,31 @@
 				"width": 398,
 				"height": 299
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "swedish-vallhund",
+			"file": "Swedish Vallhund December 2012 015.JPG",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Swedish_Vallhund_December_2012_015.JPG",
+			"author": "WestportWiki",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by-sa",
+				"name": "CC BY-SA 3.0",
+				"url": "https://creativecommons.org/licenses/by-sa/3.0"
+			},
+			"thumb": {
+				"path": "photos/swedish-vallhund.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Swedish_Vallhund_December_2012_015.JPG/960px-Swedish_Vallhund_December_2012_015.JPG",
+				"width": 640,
+				"height": 427
+			},
+			"original": {
+				"width": 5760,
+				"height": 3840
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "tibetan-mastiff",
@@ -3159,15 +3495,15 @@
 				"width": 645,
 				"height": 521
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "tibetan-spaniel",
 			"file": "Tibetansk spaniel.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Tibetansk_spaniel.jpg",
-			"author": "No machine-readable author provided. Wolfman1 assumed (based on copyright claims).",
-			"authorFrom": "commons-extmetadata",
+			"author": "Wolfman1 (Commons user)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -3183,7 +3519,7 @@
 				"width": 550,
 				"height": 372
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "tibetan-terrier",
@@ -3207,15 +3543,15 @@
 				"width": 448,
 				"height": 522
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "toy-fox-terrier",
 			"file": "Toy Fox Terrier 2.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Toy_Fox_Terrier_2.jpg",
-			"author": "Jagrolet at English Wikipedia",
-			"authorFrom": "commons-extmetadata",
+			"author": "Terry Best",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -3231,7 +3567,7 @@
 				"width": 2136,
 				"height": 1822
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "toy-manchester-terrier",
@@ -3255,7 +3591,7 @@
 				"width": 636,
 				"height": 904
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "vizsla",
@@ -3279,7 +3615,31 @@
 				"width": 2022,
 				"height": 2124
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
+		},
+		{
+			"breedId": "volpino-italiano",
+			"file": "Italianvolpino-champagne2.jpg",
+			"chosenBy": "data/manual/photos.json",
+			"filePage": "https://commons.wikimedia.org/wiki/File:Italianvolpino-champagne2.jpg",
+			"author": "Canarian",
+			"authorFrom": "commons-extmetadata",
+			"licence": {
+				"kind": "cc-by",
+				"name": "CC BY 4.0",
+				"url": "https://creativecommons.org/licenses/by/4.0"
+			},
+			"thumb": {
+				"path": "photos/volpino-italiano.jpg",
+				"sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Italianvolpino-champagne2.jpg/960px-Italianvolpino-champagne2.jpg",
+				"width": 640,
+				"height": 525
+			},
+			"original": {
+				"width": 1853,
+				"height": 1521
+			},
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "weimaraner",
@@ -3303,7 +3663,7 @@
 				"width": 480,
 				"height": 360
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "west-highland-white-terrier",
@@ -3327,7 +3687,7 @@
 				"width": 908,
 				"height": 761
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "whippet",
@@ -3351,7 +3711,7 @@
 				"width": 548,
 				"height": 412
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "wire-fox-terrier",
@@ -3375,15 +3735,15 @@
 				"width": 511,
 				"height": 428
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "wirehaired-pointing-griffon",
 			"file": "Korthalsgriffon.jpg",
 			"chosenBy": "wikidata-p18",
 			"filePage": "https://commons.wikimedia.org/wiki/File:Korthalsgriffon.jpg",
-			"author": "Elf at English Wikipedia",
-			"authorFrom": "commons-extmetadata",
+			"author": "Elf (English Wikipedia)",
+			"authorFrom": "data/manual/photos.json",
 			"licence": {
 				"kind": "cc-by-sa",
 				"name": "CC BY-SA 3.0",
@@ -3399,7 +3759,7 @@
 				"width": 500,
 				"height": 375
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "xoloitzcuintle",
@@ -3423,7 +3783,7 @@
 				"width": 2032,
 				"height": 1707
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		},
 		{
 			"breedId": "yorkshire-terrier",
@@ -3447,7 +3807,7 @@
 				"width": 1200,
 				"height": 1600
 			},
-			"retrieved": "2026-11-09"
+			"retrieved": "2026-12-04"
 		}
 	]
 }

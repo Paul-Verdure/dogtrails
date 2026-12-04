@@ -5,7 +5,7 @@ Nothing below is resolved in the data: every item is shown on the site as drafte
 until Paul sets `reviewed: true` in the manual table it comes from (or changes the entry).
 
 Tree: 164 Parker breeds, 194 leaves, 2 children at the root. Site: 161 breeds.
-Open: 0 site decisions (data/manual/decisions.json), 112 name mappings, 98 families, 0 places, 6 display names.
+Open: 0 site decisions (data/manual/decisions.json), 112 name mappings, 98 families, 0 places, 0 display names.
 
 Suggested batches: **1** (decisions, ~10 min) → **2a** (doubtful mappings) → **3** (origins) → **4a**
 (doubtful families) → **5** (photos) → **2b** and **4b** (bulk tables, tick quickly).
@@ -262,68 +262,21 @@ Their dogs form several separate subtrees: each fragment is its own leaf (`split
 
 Nothing.
 
-## 5. Photos and display names (50)
+## 5. Photos and display names (3)
 
 ### 5.1 Breeds without a credited photo (see data/reports/images.md for the reasons)
 
 A replacement goes in data/manual/photos.json; no author is guessed.
 
-- [ ] `airedale-terrier`
-- [ ] `boerboel`
-- [ ] `bullmastiff`
-- [ ] `cardigan-welsh-corgi`
-- [ ] `chinook`
-- [ ] `english-setter`
-- [ ] `finnish-spitz`
-- [ ] `german-wirehaired-pointer`
-- [ ] `gordon-setter`
 - [ ] `levriero-meridionale`
 - [ ] `mastino-abruzzese`
-- [ ] `parson-russell-terrier`
-- [ ] `pyrenean-mountain-dog`
-- [ ] `rough-collie`
-- [ ] `spinone-italiano`
-- [ ] `swedish-vallhund`
-- [ ] `volpino-italiano`
 - [ ] `xigou`
 
 ### 5.2 Author strings that are probably not a usable credit
 
-- [ ] `anatolian-shepherd`: "No machine-readable author provided. Dfence~commonswiki assumed (based on copyright claims)." ([Kangal-welpen-de 003.jpg](https://commons.wikimedia.org/wiki/File:Kangal-welpen-de_003.jpg))
-- [ ] `australian-kelpie`: "Yirr-ma at Dutch Wikipedia" ([Bashyr.jpg](https://commons.wikimedia.org/wiki/File:Bashyr.jpg))
-- [ ] `australian-terrier`: "I, Lilly M" ([Australian Terrier 002 U.jpg](https://commons.wikimedia.org/wiki/File:Australian_Terrier_002_U.jpg))
-- [ ] `berger-picard`: "No machine-readable author provided. Pleple2000 assumed (based on copyright claims)." ([Owczarek pikardyjski 63.jpg](https://commons.wikimedia.org/wiki/File:Owczarek_pikardyjski_63.jpg))
-- [ ] `bernese-mountain-dog`: "Ganjo http://fr.wikipedia.org/wiki/Utilisateur:Ganjo" ([Bouviers Bernois Ganjo.jpg](https://commons.wikimedia.org/wiki/File:Bouviers_Bernois_Ganjo.jpg))
-- [ ] `bouvier-des-flandres`: "Basco at Dutch Wikipedia" ([Bouvier.JPG](https://commons.wikimedia.org/wiki/File:Bouvier.JPG))
-- [ ] `dogue-de-bordeaux`: "DJT at Dutch Wikipedia" ([DJT 0086.jpg](https://commons.wikimedia.org/wiki/File:DJT_0086.jpg))
-- [ ] `english-foxhound`: "Chasse_a_courre.jpg: Luna04 at fr.wikipedia derivative work: Anka Friedrich (talk)" ([English Foxhound.jpg](https://commons.wikimedia.org/wiki/File:English_Foxhound.jpg))
-- [ ] `flat-coated-retriever`: "I, Gunnandreassen" ([Flat Coated Retriever - black.jpg](https://commons.wikimedia.org/wiki/File:Flat_Coated_Retriever_-_black.jpg))
-- [ ] `german-shorthaired-pointer`: "Bonnie van den Born, http://www.bonfoto.nl" ([Duitse staande korthaar 10-10-1.jpg](https://commons.wikimedia.org/wiki/File:Duitse_staande_korthaar_10-10-1.jpg))
-- [ ] `giant-schnauzer`: "Bonnie van den Born, http://www.bonfoto.nl" ([Bvdb-riesen schnauzer.jpg](https://commons.wikimedia.org/wiki/File:Bvdb-riesen_schnauzer.jpg))
-- [ ] `irish-setter`: "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia) Publicada por/Publish by: Luis Miguel Bugallo Sánchez" ([Can Setter dog GFDL.jpg](https://commons.wikimedia.org/wiki/File:Can_Setter_dog_GFDL.jpg))
-- [ ] `komondor`: "Photo taken by Flickr user whartonds. Edit (cropped) by Pharaoh Hound." ([Komondor Westminster Dog Show crop.jpg](https://commons.wikimedia.org/wiki/File:Komondor_Westminster_Dog_Show_crop.jpg))
-- [ ] `nova-scotia-duck-tolling-retriever`: "Cal119 at English Wikipedia" ([Duck Toller.jpg](https://commons.wikimedia.org/wiki/File:Duck_Toller.jpg))
-- [ ] `otterhound`: "No machine-readable author provided. Machinecha~commonswiki assumed (based on copyright claims)." ([Two otterhounds.jpg](https://commons.wikimedia.org/wiki/File:Two_otterhounds.jpg))
-- [ ] `puli`: "Sannse at the English-language Wikipedia" ([Puli 600.jpg](https://commons.wikimedia.org/wiki/File:Puli_600.jpg))
-- [ ] `rat-terrier`: "Elf at English Wikipedia" ([AmRatTerr11 fx wb.jpg](https://commons.wikimedia.org/wiki/File:AmRatTerr11_fx_wb.jpg))
-- [ ] `redbone-coonhound`: "The original uploader was Arlawson at English Wikipedia." ([Memphis the Redbone Coonhound (7 Nov 2004).jpg](https://commons.wikimedia.org/wiki/File:Memphis_the_Redbone_Coonhound_(7_Nov_2004).jpg))
-- [ ] `samoyed`: "No machine-readable author provided. Pleple2000 assumed (based on copyright claims)." ([Samojed00.jpg](https://commons.wikimedia.org/wiki/File:Samojed00.jpg))
-- [ ] `schipperke`: "No machine-readable author provided. 鏑木對馬守 assumed (based on copyright claims)." ([Schipperke0001.jpg](https://commons.wikimedia.org/wiki/File:Schipperke0001.jpg))
-- [ ] `scottish-deerhound`: "No machine-readable author provided. Pleple2000 assumed (based on copyright claims)." ([Deerhound 305.jpg](https://commons.wikimedia.org/wiki/File:Deerhound_305.jpg))
-- [ ] `scottish-terrier`: "I, Mider" ([Scotish terrier burleska 2005.jpg](https://commons.wikimedia.org/wiki/File:Scotish_terrier_burleska_2005.jpg))
-- [ ] `staffordshire-bull-terrier`: "No machine-readable author provided. Aixeneta assumed (based on copyright claims)." ([Staffie.jpg](https://commons.wikimedia.org/wiki/File:Staffie.jpg))
-- [ ] `tibetan-spaniel`: "No machine-readable author provided. Wolfman1 assumed (based on copyright claims)." ([Tibetansk spaniel.jpg](https://commons.wikimedia.org/wiki/File:Tibetansk_spaniel.jpg))
-- [ ] `toy-fox-terrier`: "Jagrolet at English Wikipedia" ([Toy Fox Terrier 2.jpg](https://commons.wikimedia.org/wiki/File:Toy_Fox_Terrier_2.jpg))
-- [ ] `wirehaired-pointing-griffon`: "Elf at English Wikipedia" ([Korthalsgriffon.jpg](https://commons.wikimedia.org/wiki/File:Korthalsgriffon.jpg))
 
 ### 5.3 Drafted display names (data/manual/display-names.json)
 
-- [ ] `irish-wolfhound` → "Irish Wolfhound": Casing only. Wikidata label "Irish wolfhound"; Parker "Irish Wolfhound"; FCI IRISH WOLFHOUND (160).
-- [ ] `levriero-meridionale` → "Levriero Meridionale": Casing only. Wikidata label "Levriero meridionale"; Parker "Levriero Meridionale"; no FCI standard.
-- [ ] `newfoundland` → "Newfoundland": Wikidata label "Newfoundland dog"; Parker "Newfoundland"; FCI NEWFOUNDLAND (50).
-- [ ] `old-english-sheepdog` → "Old English Sheepdog": Casing only. Wikidata label "Old English sheepdog"; Parker "Old English Sheepdog"; FCI OLD ENGLISH SHEEPDOG (16).
-- [ ] `portuguese-water-dog` → "Portuguese Water Dog": Casing only. Wikidata label "Portuguese water dog"; Parker "Portuguese Water Dog"; FCI PORTUGUESE WATER DOG (37).
-- [ ] `cane-paratore` → "Cane Paratore": Wikidata label "Cane Toccatore" (item found by label search on "Cane Paratore"); Parker: Cane Paratore; no FCI standard.
 
 ## 2b. Other name mappings (no doubt found, tick in bulk) (112)
 

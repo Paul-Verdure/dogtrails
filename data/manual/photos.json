@@ -1,14 +1,305 @@
 {
 	"_about": "Hand-picked Commons photos and author credits (Paul, 2026-11-09). `file` replaces the Wikidata P18 image; `author` replaces the Commons metadata text when it is not a usable credit. Drafted with Claude Code on 2026-11-09 after looking at each photo and reading its Commons file page; reviewed=false until Paul checks it.",
 	"entries": [
-		{ "breedId": "american-cocker-spaniel", "file": "American Cocker Spaniel buff portrait.jpg", "basis": "P18 'AmericanCockerSpaniel wb.jpg' has no author on Commons; the other P18 'Cocker Spaniel Puppy.jpg' is a derivative whose photographer is not named. Replacement: buff adult, head and shoulders, Mike Baird (Flickr), CC BY 2.0.", "reviewed": true },
-		{ "breedId": "basset-hound", "file": "Basset Hound (Havlíčkův Brod) 02.jpg", "basis": "P18 'Basset Hound 600.jpg' has no author on Commons. Replacement: tricolour adult sitting, full body, Pohled 111, CC BY-SA 4.0.", "reviewed": true },
-		{ "breedId": "shetland-sheepdog", "file": "Shetland Sheepdog female sable.jpg", "basis": "P18 'ShetlandShpdogBlue2 wb.jpg' has no author on Commons. Replacement: sable female, head portrait, Linsenhejhej, CC BY-SA 3.0.", "reviewed": true },
-		{ "breedId": "poodle", "file": "Standard Poodle cream standing.jpg", "basis": "The P18 kept ('Miniature Poodle (Hungary).jpg') shows a miniature; the page covers every size and Parker's tree leaf is the standard poodle (SPOO). Replacement: cream standard poodle standing, full body, John Leslie (Flickr), CC BY 2.0.", "reviewed": true },
-		{ "breedId": "german-spitz", "author": "Teuteul (French Wikipedia)", "basis": "Commons Author field: {{original uploader|Teuteul|wikipedia|fr}}; the metadata text is an upload note.", "reviewed": true },
-		{ "breedId": "golden-retriever", "author": "Janneke Vreugdenhil; derivative work by Anka Friedrich", "basis": "Commons Author field names the original photographer of Dukedestiny01.jpg and the derivative; the metadata text keeps raw wiki markup.", "reviewed": true },
-		{ "breedId": "chow-chow", "author": "Prayitno (Flickr)", "basis": "Commons Author field links Flickr user 34128007@N04 with the display name 'Prayitno/more than 2.5 millions views: thank you!'; the name is kept, the message is dropped.", "reviewed": true },
-		{ "breedId": "saluki", "author": "r. (Redgunamo on Commons)", "basis": "Commons Author field is 'r.' ({{own}} work); the uploader account is Redgunamo. The chosen attribution 'r.' is kept, the account added so the credit can be traced.", "reviewed": true },
-		{ "breedId": "briard", "author": "Birgit Balzer", "basis": "Commons Author field: 'Birgit Balzer, Deutschland (uploaded by Caronna ...)'; the upload note is dropped.", "reviewed": true }
+		{
+			"breedId": "american-cocker-spaniel",
+			"file": "American Cocker Spaniel buff portrait.jpg",
+			"basis": "P18 'AmericanCockerSpaniel wb.jpg' has no author on Commons; the other P18 'Cocker Spaniel Puppy.jpg' is a derivative whose photographer is not named. Replacement: buff adult, head and shoulders, Mike Baird (Flickr), CC BY 2.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "basset-hound",
+			"file": "Basset Hound (Havlíčkův Brod) 02.jpg",
+			"basis": "P18 'Basset Hound 600.jpg' has no author on Commons. Replacement: tricolour adult sitting, full body, Pohled 111, CC BY-SA 4.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "shetland-sheepdog",
+			"file": "Shetland Sheepdog female sable.jpg",
+			"basis": "P18 'ShetlandShpdogBlue2 wb.jpg' has no author on Commons. Replacement: sable female, head portrait, Linsenhejhej, CC BY-SA 3.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "poodle",
+			"file": "Standard Poodle cream standing.jpg",
+			"basis": "The P18 kept ('Miniature Poodle (Hungary).jpg') shows a miniature; the page covers every size and Parker's tree leaf is the standard poodle (SPOO). Replacement: cream standard poodle standing, full body, John Leslie (Flickr), CC BY 2.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "german-spitz",
+			"author": "Teuteul (French Wikipedia)",
+			"basis": "Commons Author field: {{original uploader|Teuteul|wikipedia|fr}}; the metadata text is an upload note.",
+			"reviewed": true
+		},
+		{
+			"breedId": "golden-retriever",
+			"author": "Janneke Vreugdenhil; derivative work by Anka Friedrich",
+			"basis": "Commons Author field names the original photographer of Dukedestiny01.jpg and the derivative; the metadata text keeps raw wiki markup.",
+			"reviewed": true
+		},
+		{
+			"breedId": "chow-chow",
+			"author": "Prayitno (Flickr)",
+			"basis": "Commons Author field links Flickr user 34128007@N04 with the display name 'Prayitno/more than 2.5 millions views: thank you!'; the name is kept, the message is dropped.",
+			"reviewed": true
+		},
+		{
+			"breedId": "saluki",
+			"author": "r. (Redgunamo on Commons)",
+			"basis": "Commons Author field is 'r.' ({{own}} work); the uploader account is Redgunamo. The chosen attribution 'r.' is kept, the account added so the credit can be traced.",
+			"reviewed": true
+		},
+		{
+			"breedId": "briard",
+			"author": "Birgit Balzer",
+			"basis": "Commons Author field: 'Birgit Balzer, Deutschland (uploaded by Caronna ...)'; the upload note is dropped.",
+			"reviewed": true
+		},
+		{
+			"breedId": "airedale-terrier",
+			"file": "Airedale terrier head, Josselin 01.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file is \"Copyrighted free use\", not a free licence we accept. Replacement: head portrait, Amélie Tsaag Valren, CC BY-SA 4.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "boerboel",
+			"file": "Boerboel fawn.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: fawn adult standing, side view, Jln115, CC BY-SA 4.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "bullmastiff",
+			"file": "Bullmastiff Lotte.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: fawn adult, head and shoulders, Maja Dumat (Flickr), CC BY 2.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "cardigan-welsh-corgi",
+			"file": "Welsh Corgi Cardigan named Flow 2020 6.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: brindle-and-white adult lying, GrzegorzWicher, CC BY-SA 4.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "chinook",
+			"file": "Chinook Olympics 07 020.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file is \"Copyrighted free use\" with no author. Replacement: tawny adult, head portrait, jude (Flickr), CC BY 2.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "english-setter",
+			"file": "English Setter 04.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: white adult in show stance, Sagaciousphil, CC BY-SA 3.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "finnish-spitz",
+			"file": "Finnishspitzpysty2.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: red adult standing, Canarian, CC BY 4.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "german-wirehaired-pointer",
+			"file": "German Wirehaired Pointer 2011.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: roan adult standing, full body, ad bekkers, CC BY-SA 3.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "gordon-setter",
+			"file": "Gordon Setter 16.10.2011 6pl.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: black-and-tan adult in show stance, Pleple2000, CC BY-SA 3.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "parson-russell-terrier",
+			"file": "Parson Russell Terier.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: white-and-tan adult standing, side view, Sadnes, CC BY-SA 3.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "pyrenean-mountain-dog",
+			"file": "Great Pyrenees Mountain Dog 2.png",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: white adult standing, side view, HeartSpoon, CC BY-SA 4.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "rough-collie",
+			"file": "Rough Collie head.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file is GPL, not a licence we accept. Replacement: sable head portrait, WisewynD, CC BY-SA 3.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "spinone-italiano",
+			"file": "Spinone Italiano.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: orange-roan adult in grass, Caroline Granycome, CC BY-SA 2.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "swedish-vallhund",
+			"file": "Swedish Vallhund December 2012 015.JPG",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: grey sable adult, head and shoulders, WestportWiki, CC BY-SA 3.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "volpino-italiano",
+			"file": "Italianvolpino-champagne2.jpg",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. P18 file has no author. Replacement: champagne adult standing, Canarian, CC BY 4.0.",
+			"reviewed": true
+		},
+		{
+			"breedId": "anatolian-shepherd",
+			"author": "Dfence (Commons user)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{Author assumed|Dfence~commonswiki}}.",
+			"reviewed": true
+		},
+		{
+			"breedId": "australian-kelpie",
+			"author": "D.N. Geerlings (Yirr-ma, Dutch Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: D.N. Geerlings, user Yirr-ma on Dutch Wikipedia.",
+			"reviewed": true
+		},
+		{
+			"breedId": "australian-terrier",
+			"author": "Lilly M",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: User:Lilly M; metadata text \"I, Lilly M\".",
+			"reviewed": true
+		},
+		{
+			"breedId": "berger-picard",
+			"author": "Pleple2000",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{Author assumed|Pleple2000}}, also the uploader.",
+			"reviewed": true
+		},
+		{
+			"breedId": "bernese-mountain-dog",
+			"author": "Ganjo (French Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: Ganjo, user of French Wikipedia; the URL is dropped.",
+			"reviewed": true
+		},
+		{
+			"breedId": "bouvier-des-flandres",
+			"author": "Basco (Dutch Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{user at project|Basco|wikipedia|nl}}.",
+			"reviewed": true
+		},
+		{
+			"breedId": "dogue-de-bordeaux",
+			"author": "DJT (Dutch Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{user at project|DJT|wikipedia|nl}}.",
+			"reviewed": true
+		},
+		{
+			"breedId": "english-foxhound",
+			"author": "Luna04 (French Wikipedia); derivative work by Anka Friedrich",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: Luna04 for Chasse_a_courre.jpg; Anka Friedrich made the derivative.",
+			"reviewed": true
+		},
+		{
+			"breedId": "flat-coated-retriever",
+			"author": "Gunnandreassen",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: User:Gunnandreassen; metadata text \"I, Gunnandreassen\".",
+			"reviewed": true
+		},
+		{
+			"breedId": "german-shorthaired-pointer",
+			"author": "Bonnie van den Born",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: Bonnie van den Born, http://www.bonfoto.nl; the URL is dropped.",
+			"reviewed": true
+		},
+		{
+			"breedId": "giant-schnauzer",
+			"author": "Bonnie van den Born",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: Bonnie van den Born, http://www.bonfoto.nl; the URL is dropped.",
+			"reviewed": true
+		},
+		{
+			"breedId": "irish-setter",
+			"author": "Luis Miguel Bugallo Sánchez",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: Luis Miguel Bugallo Sánchez (Lmbuga); the account links are dropped.",
+			"reviewed": true
+		},
+		{
+			"breedId": "komondor",
+			"author": "whartonds (Flickr); cropped by Pharaoh Hound",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: photo by Flickr user whartonds, cropped by User:Pharaoh Hound.",
+			"reviewed": true
+		},
+		{
+			"breedId": "nova-scotia-duck-tolling-retriever",
+			"author": "Cal119 (English Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{user at project|Cal119|wikipedia|en}}.",
+			"reviewed": true
+		},
+		{
+			"breedId": "otterhound",
+			"author": "Machinecha (Commons user)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{Author assumed|Machinecha~commonswiki}}, also the uploader.",
+			"reviewed": true
+		},
+		{
+			"breedId": "puli",
+			"author": "Sannse (English Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: User:Sannse on English Wikipedia.",
+			"reviewed": true
+		},
+		{
+			"breedId": "rat-terrier",
+			"author": "Elf (English Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{user at project|Elf|wikipedia|en}}.",
+			"reviewed": true
+		},
+		{
+			"breedId": "redbone-coonhound",
+			"author": "Arlawson (English Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. No Author line on Commons; the metadata names Arlawson, original uploader on English Wikipedia, as the author by default.",
+			"reviewed": true
+		},
+		{
+			"breedId": "samoyed",
+			"author": "Pleple2000",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{Author assumed|Pleple2000}}, also the uploader.",
+			"reviewed": true
+		},
+		{
+			"breedId": "schipperke",
+			"author": "鏑木對馬守 (Commons user)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{Author assumed|鏑木對馬守}}, also the uploader.",
+			"reviewed": true
+		},
+		{
+			"breedId": "scottish-deerhound",
+			"author": "Pleple2000",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{Author assumed|Pleple2000}}, also the uploader.",
+			"reviewed": true
+		},
+		{
+			"breedId": "scottish-terrier",
+			"author": "Mider (Commons user)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Metadata text \"I, Mider\"; the uploader is Mider.",
+			"reviewed": true
+		},
+		{
+			"breedId": "staffordshire-bull-terrier",
+			"author": "Aixeneta (Commons user)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{Author assumed|Aixeneta}}, also the uploader.",
+			"reviewed": true
+		},
+		{
+			"breedId": "tibetan-spaniel",
+			"author": "Wolfman1 (Commons user)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{Author assumed|Wolfman1}}.",
+			"reviewed": true
+		},
+		{
+			"breedId": "toy-fox-terrier",
+			"author": "Terry Best",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author field: Terry Best (the metadata showed the English Wikipedia uploader Jagrolet).",
+			"reviewed": true
+		},
+		{
+			"breedId": "wirehaired-pointing-griffon",
+			"author": "Elf (English Wikipedia)",
+			"basis": "Picked with Claude Code, approved by Paul 2026-12-04. Commons Author: {{user at project|Elf|wikipedia|en}}.",
+			"reviewed": true
+		}
 	]
 }
